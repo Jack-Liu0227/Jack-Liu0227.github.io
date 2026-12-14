@@ -26,6 +26,44 @@
 
   const certificates = [
     {
+      id: 'xjtu-ta-cup-qitu',
+      category: 'competition',
+      date: '2026.12',
+      file: 'assets/certificates/2026_12_西安交通大学电信TA杯_优秀奖_启途智学.jpg',
+      downloadFile: 'assets/certificates/2026_12_西安交通大学电信TA杯_优秀奖_启途智学.pdf',
+      downloadName: '2026-12_西安交通大学电信TA杯_优秀奖_启途智学.pdf',
+      redacted: false,
+      zh: {
+        title: '西安交通大学《电信T.A杯》“AI+教育”创新应用技能大赛 优秀奖',
+        issuer: '西安交通大学《电信T.A杯》“AI+教育”创新应用技能大赛组委会',
+        detail: '作品《启途智学--与AI共成长，启发新思维》· 团队负责人（刘宇杰、贾淙然、万昊泽）· 大学生创新创业组赛道'
+      },
+      en: {
+        title: 'Excellence Award — XJTU "Telecom T.A Cup" AI + Education Innovation Application Skills Competition',
+        issuer: 'Organizing Committee of XJTU "Telecom T.A Cup" AI + Education Competition',
+        detail: '"Qitu Zhixue: Growing with AI, Inspiring New Thinking" · Team Leader (Yujie Liu, Congran Jia, Haoze Wan) · University Innovation & Entrepreneurship Track'
+      }
+    },
+    {
+      id: 'xjtu-ta-cup-lanji',
+      category: 'competition',
+      date: '2026.12',
+      file: 'assets/certificates/2026_12_西安交通大学电信TA杯_优秀奖_览籍智研.jpg',
+      downloadFile: 'assets/certificates/2026_12_西安交通大学电信TA杯_优秀奖_览籍智研.pdf',
+      downloadName: '2026-12_西安交通大学电信TA杯_优秀奖_览籍智研.pdf',
+      redacted: false,
+      zh: {
+        title: '西安交通大学《电信T.A杯》“AI+教育”创新应用技能大赛 优秀奖',
+        issuer: '西安交通大学《电信T.A杯》“AI+教育”创新应用技能大赛组委会',
+        detail: '作品《览籍智研-个人科研辅助agent》· 团队成员（负责人：刘嘉瑞，成员：刘嘉瑞、刘宇杰）· AI For Science 赛道'
+      },
+      en: {
+        title: 'Excellence Award — XJTU "Telecom T.A Cup" AI + Education Innovation Application Skills Competition',
+        issuer: 'Organizing Committee of XJTU "Telecom T.A Cup" AI + Education Competition',
+        detail: '"Lanjing Zhiyan: Personal Research Assistant Agent" · Team Member (Leader: Jiarui Liu; Members: Jiarui Liu, Yujie Liu) · AI For Science Track'
+      }
+    },
+    {
       id: 'caet-qitu',
       category: 'competition',
       date: '2026.11',
@@ -287,7 +325,7 @@
       skip: '跳到正文',
       back: '← 返回个人主页',
       zipBtn: '打包下载全部证书 (.zip)',
-      subtitle: '共收录 14 项竞赛获奖、奖学金荣誉及语言技能证书，支持点击查看大图、单份下载及一键打包下载。涉及个人身份证号与校验码的证书已作隐私脱敏处理。',
+      subtitle: '共收录 16 项竞赛获奖、奖学金荣誉及语言技能证书，支持点击查看大图、单份下载及一键打包下载。涉及个人身份证号与校验码的证书已作隐私脱敏处理。',
       categories: {
         all: '全部证书',
         competition: '竞赛获奖',
@@ -296,7 +334,9 @@
       },
       preview: '查看大图',
       download: '下载原图',
+      downloadPdf: '下载 PDF',
       downloadModal: '下载此证书',
+      downloadModalPdf: '下载原版 PDF',
       redactedTag: '隐私已脱敏',
       close: '关闭',
       prev: '上一张',
@@ -317,7 +357,7 @@
       skip: 'Skip to content',
       back: '← Back to Homepage',
       zipBtn: 'Download All Certificates (.zip)',
-      subtitle: 'Archive of 14 competition awards, scholarships, and qualification certificates with full-size preview, individual download, and one-click ZIP archive. Personal ID and verification codes have been redacted for privacy.',
+      subtitle: 'Archive of 16 competition awards, scholarships, and qualification certificates with full-size preview, individual download, and one-click ZIP archive. Personal ID and verification codes have been redacted for privacy.',
       categories: {
         all: 'All',
         competition: 'Competitions',
@@ -326,7 +366,9 @@
       },
       preview: 'Preview',
       download: 'Download',
+      downloadPdf: 'Download PDF',
       downloadModal: 'Download Certificate',
+      downloadModalPdf: 'Download Original PDF',
       redactedTag: 'Redacted',
       close: 'Close',
       prev: 'Previous',
@@ -444,8 +486,8 @@
       previewBtn.type = 'button';
       previewBtn.addEventListener('click', () => openModal(idx));
 
-      const downloadLink = el('a', t.download, 'cert-action-btn primary');
-      downloadLink.href = item.file;
+      const downloadLink = el('a', item.downloadFile ? t.downloadPdf : t.download, 'cert-action-btn primary');
+      downloadLink.href = item.downloadFile || item.file;
       downloadLink.download = item.downloadName;
 
       actions.append(previewBtn, downloadLink);
@@ -465,9 +507,9 @@
     els.modalImg.src = item.file;
     els.modalImg.alt = info.title;
     els.modalCounter.textContent = `${modalIndex + 1} / ${filteredItems.length}`;
-    els.modalDownload.href = item.file;
+    els.modalDownload.href = item.downloadFile || item.file;
     els.modalDownload.download = item.downloadName;
-    els.modalDownload.textContent = t.downloadModal;
+    els.modalDownload.textContent = item.downloadFile ? t.downloadModalPdf : t.downloadModal;
     els.modalPrev.hidden = filteredItems.length <= 1;
     els.modalNext.hidden = filteredItems.length <= 1;
   }

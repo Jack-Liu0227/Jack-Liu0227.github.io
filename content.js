@@ -78,6 +78,28 @@ window.homepageContent = {
             ]
           },
           {
+            period: '2026.12 — 至今',
+            title: 'KappaPilot：本地优先、模型无关的热导率研究 AI 智能体',
+            role: '核心开发者',
+            content: '面向 macOS、Windows 与 Linux 的热导率研究工作区与智能体系统，在统一工作区中串联晶体结构、热输运证据、候选材料与实验方案研究，并将输入数据、代码、图表、日志与证据局限性一并留痕保存（内置 Ag 基硫族化合物热输运示例）。',
+            method: '结合 Tauri 桌面应用、OpenCode 智能体运行时与带身份认证的浏览器网关（osd 服务端与终端客户端），支持中英文切换、自定义/本地模型服务商、MCP 连接器（文献检索、OpenAlex、Materials Project、Zotero、Docling、PubChem、Hugging Face 等）及可编辑科研工作流，覆盖文献数据调研、数据分析、AI4Kappa 300 K 候选筛选、逆向结构生成、声子与稳定性模拟校验及实验方案起草。',
+            results: [
+              '开源代码仓库：[Jack-Liu0227/KappaPilot](https://github.com/Jack-Liu0227/KappaPilot) <span class="paper-tag">开源项目</span>',
+              '实现跨对话任务看板、工作流模板库、交互式三维晶体结构预览及严格区分模型估算/输运模拟/实验测量/未执行方案的科学核查工作流。'
+            ]
+          },
+          {
+            period: '2026.11 — 至今',
+            title: 'matdb：金属材料数据库与性能预测逆向设计平台',
+            role: '项目开发者',
+            content: '提供铝合金、高熵合金（HEA）、钢与钛合金成分、性能观测、来源与数据集检索的中英文双语材料数据库平台，支持公开资料库免登录浏览与受限资料库按数据集授权访问。',
+            method: '采用 Web 前端 + 后端服务 + PostgreSQL 的 Docker Compose 全栈架构，支持固定版本清单分片校验下载、经验性质估算、带分组留出验证说明的成分研究基线模型预测及多目标逆向设计接口；配套后台数据集授权与模型训练发布（/admin/access、/admin/model-training）、程序 API Key 审批配额及结构化数据字典文档体系。',
+            results: [
+              '开源代码仓库：[Jack-Liu0227/AlloyDatabase](https://github.com/Jack-Liu0227/AlloyDatabase) <span class="paper-tag">开源项目</span>',
+              '打通网页端账号会话与程序 API 查询、SHA-256 校验分片下载、单点预测及多目标成分逆向设计全流程。'
+            ]
+          },
+          {
             period: '2025.03 — 至今',
             title: '科研 AI Agent 智能体架构与自动化工作流 (Vibe Coding)',
             role: '课题负责人',
@@ -119,7 +141,7 @@ window.homepageContent = {
       },
       awards: {
         title: '荣誉奖励',
-        certificatesNote: '（仅展示部分代表性荣誉，全部 14 项获奖及资格证书支持在线浏览与打包下载）',
+        certificatesNote: '（仅展示部分代表性荣誉，全部 16 项获奖及资格证书支持在线浏览与打包下载）',
         certificatesLinkText: '查看与下载全部证书 ↗',
         certificatesUrl: 'certificates.html',
         items: [
@@ -222,6 +244,28 @@ window.homepageContent = {
             ]
           },
           {
+            period: '2026.12 - Present',
+            title: 'KappaPilot: Local-First, Model-Agnostic AI Agent for Thermal Conductivity Research',
+            role: 'Core Developer',
+            content: 'A cross-platform (macOS, Windows, Linux) thermal conductivity research workspace and AI agent system unifying crystal structures, thermal transport evidence, candidate materials, and experimental plans while preserving inputs, code, figures, logs, and explicit evidence gaps alongside each result (bundled with an Ag-chalcogenide thermal workflow).',
+            method: 'Combines a Tauri desktop shell, OpenCode agent runtime, and an authenticated browser gateway (osd headless server & terminal client), supporting bilingual EN/ZH UI, custom/local model endpoints, curated MCP connectors (literature search, OpenAlex, Materials Project, Zotero, Docling, PubChem, Hugging Face), and editable workflows covering literature review, thermal data analysis, AI4Kappa 300 K candidate screening, inverse structure generation, phonon/stability validation checks, and experimental proposals.',
+            results: [
+              'Open-source repository: [Jack-Liu0227/KappaPilot](https://github.com/Jack-Liu0227/KappaPilot) <span class="paper-tag">Open Source</span>',
+              'Features a cross-conversation tasks board, reusable workflow library, interactive 3D crystal structure preview, and scientific verification rules separating estimates, simulations, measurements, and proposed protocols.'
+            ]
+          },
+          {
+            period: '2026.11 - Present',
+            title: 'matdb: Alloy Materials Database & Property Prediction Platform',
+            role: 'Developer',
+            content: 'A bilingual (EN/ZH) alloy materials database and modeling platform covering aluminum alloys, high-entropy alloys (HEAs), steels, and titanium alloys, providing open dataset browsing without login alongside per-dataset authorized workspaces.',
+            method: 'Built on a full-stack Docker Compose architecture (Web frontend, Backend API, and PostgreSQL), supporting pinned-version manifest downloads with SHA-256 verification, empirical property estimation, group-holdout-validated composition baseline predictions, multi-target inverse design, admin access/model-training consoles (/admin/access, /admin/model-training), and API key approval/quota workflows.',
+            results: [
+              'Open-source repository: [Jack-Liu0227/AlloyDatabase](https://github.com/Jack-Liu0227/AlloyDatabase) <span class="paper-tag">Open Source</span>',
+              'Delivers unified web-session and programmatic API workflows for alloy query, checksummed dataset downloads, property prediction, and multi-objective inverse composition design.'
+            ]
+          },
+          {
             period: '2025.03 - Present',
             title: 'Scientific AI Agents & Workflow Automation (Vibe Coding)',
             role: 'Project Leader',
@@ -263,7 +307,7 @@ window.homepageContent = {
       },
       awards: {
         title: 'Honors & Awards',
-        certificatesNote: '(Displaying selected honors only. Browse and download all 14 certificates in the full gallery)',
+        certificatesNote: '(Displaying selected honors only. Browse and download all 16 certificates in the full gallery)',
         certificatesLinkText: 'View & Download All Certificates ↗',
         certificatesUrl: 'certificates.html',
         items: [
