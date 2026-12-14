@@ -7,7 +7,7 @@ window.homepageContent = {
       name: '刘宇杰',
       position: '博士研究生（硕博连读）',
       supervisor: '导师：Turab Lookman 教授（美国物理学会会士 APS Fellow）',
-      badges: ['中共党员', '英语 CET-6', 'GPA: 3.958/5', '机器学习预测', '大模型逆向设计', 'AI Agent'],
+      badges: ['中共党员', '英语 CET-6', 'GPA: 3.958/5', '材料信息学', '机器学习预测', '大模型逆向设计', 'AI Agent'],
       affiliations: [
         '西安交通大学 材料科学与工程学院',
         '金属材料强度国家重点实验室 / 多孔金属材料国家重点实验室'
@@ -28,6 +28,14 @@ window.homepageContent = {
           '我是西安交通大学材料科学与工程学院硕博连读研究生，导师为 **Turab Lookman 教授**（美国物理学会会士 APS Fellow，前美国洛斯阿拉莫斯国家实验室资深科学家）。本科毕业于武汉理工大学新能源材料与器件专业（保研至西安交通大学）。',
           '我的研究方向为**材料信息学（Materials Informatics）**，关注如何提高机器学习与大语言模型（LLMs）在材料性能预测中的准确性与外推能力，并将其用于新材料的逆向设计。目前的工作沿三条主线展开：一是建立晶格热导率与弹性性质的快速预测模型，并以大语言模型辅助设计超低晶格热导率硫族化物；二是评估大语言模型在合金力学性能预测中的分布外（OOD）泛化能力，同时建设开源金属材料数据库作为数据基础；三是将上述方法封装为科研智能体，使文献调研、候选筛选到实验方案起草的流程自动化。相关成果发表于 ***Advanced Science***（第一作者）、***Advanced Materials***、***Applied Physics Letters*** 等期刊。',
           '科研之外，我长期关注 AI 编程工具与 Vibe Coding 开发方式，个人工作流从单一 Agent 逐步迭代到多 Agent 任务看板协同，相关智能体作品获中国教育技术协会“AI+教育”创新应用技能大赛全国二等奖。平时喜欢打篮球、听音乐。欢迎各位学术同仁与朋友交流合作！'
+        ],
+        skillsTitle: '核心技术栈：',
+        skills: [
+          'Python（PyTorch / pymatgen / FastAPI）',
+          'TypeScript / React',
+          'Rust（Tauri）',
+          'Docker / PostgreSQL',
+          'AI Agent & MCP 开发'
         ]
       },
       education: {
@@ -55,7 +63,7 @@ window.homepageContent = {
         items: [
           {
             period: '2025.09 — 至今',
-            title: '大语言模型在金属材料中的性能预测与设计',
+            title: '大语言模型在金属材料中的性能预测与设计（含开源数据库 matdb）',
             role: '课题负责人',
             content: '评估通用大语言模型对合金力学性能的预测能力，重点刻画其面对陌生成分、工艺与性能区间时的分布外（OOD）泛化表现，并建设支撑该研究的开源金属材料数据库 matdb。',
             method: '以 Wasserstein 距离量化测试数据相对训练分布的偏移程度，构建大语言模型合金性能预测的 OOD 基准，并对比“陌生成分/工艺”与“前所未有的性能值”两类外推场景下的失效模式；基于 Web 前端 + 后端服务 + PostgreSQL（Docker Compose）开发 matdb，收录铝合金、高熵合金（HEA）、钢与钛合金数据，提供按数据集授权访问、SHA-256 校验的固定版本下载、基线模型预测与多目标成分逆向设计接口。',
@@ -80,7 +88,7 @@ window.homepageContent = {
           },
           {
             period: '2025.03 — 至今',
-            title: '科研 AI Agent 智能体架构与自动化工作流 (Vibe Coding)',
+            title: '科研 AI Agent 智能体架构与自动化工作流（Vibe Coding · 含 KappaPilot）',
             role: '课题负责人',
             content: '将大语言模型智能体引入科研流程，覆盖文献调研、数据分析、材料设计与实验方案生成等环节。代表性系统 **KappaPilot** 延续上述 Ag 基硫族化物超低晶格热导率研究，面向该体系开展自动化材料设计。',
             method: '基于 Cursor → Augment Code → Trae/Qoder → Claude Code/Codex/OpenCode → WorkBuddy → Pi → Multica/Orca/AionUI 工具链迭代开发，由单一 Agent 逐步过渡到任务看板驱动的多 Agent 协同。KappaPilot 采用 Tauri 桌面端 + OpenCode 智能体运行时 + 带身份认证的浏览器网关架构，通过 MCP 接入 OpenAlex、Materials Project、Zotero 等数据源，以可编辑工作流串联文献与晶体数据调研、AI4Kappa 热导率筛选（300 K）、候选结构逆向生成、声子与稳定性校验及实验方案起草，研究对象限定为不超过四元的 Ag 基硫族化合物。',
@@ -95,11 +103,11 @@ window.homepageContent = {
           {
             period: '2021.01 — 2022.09',
             title: '碳基材料用于分相传输 Zn 空气电池正极',
-            role: '课题负责人',
+            role: '国家级大创项目负责人',
             content: '制备用于分相传输锌空气电池正极的碳基双功能多孔骨架，并优化其制备工艺。',
             method: '采用 3D 打印成型，结合冷冻干燥、碳化与电沉积工艺，调控骨架孔结构与电化学性能。',
             results: [
-              '国家授权发明专利一项：《一种基于 3D 打印的锌空气电池复合正极的制备方法》（已授权）'
+              '国家授权发明专利一项：《一种基于 3D 打印的锌空气电池复合正极的制备方法》（已授权，第二发明人）'
             ]
           }
         ]
@@ -132,13 +140,35 @@ window.homepageContent = {
           { period: '2024.12', institution: '中国移动创客马拉松大赛（西安交大-中国移动数字政府联合研究院 AI+行业应用专题赛）**三等奖**', detail: '项目《智热未来——AI驱动的热界面材料创新》' },
           { period: '2023 — 2024', institution: '西安交通大学 校级一等学业奖学金', detail: '' },
           { period: '2022', institution: '国家授权发明专利：《一种基于 3D 打印的锌空气电池复合正极的制备方法》', detail: '第二发明人，已授权' },
-          { period: '2020 — 2021', institution: '国家励志奖学金（连续两届）', detail: '武汉理工大学 (2019–2020、2020–2021 学年)' }
+          { period: '2020 — 2021', institution: '国家励志奖学金（连续两届）', detail: '武汉理工大学 (2019–2020、2020–2021 学年)' },
+          { period: '2020 — 2021', institution: '武汉理工大学 校优秀学生干部', detail: '2020–2021 学年' }
+        ]
+      },
+      practice: {
+        title: '社会实践 & 学生工作',
+        items: [
+          {
+            period: '2025.09 — 2026.03',
+            institution: 'WSP-全职妈妈再就业帮扶',
+            detail: '基于 Coze 平台搭建简历生成、岗位查询、岗位推荐与法规咨询智能体，辅助全职妈妈再就业。'
+          },
+          {
+            period: '2024.07 — 2024.09',
+            institution: '挑战杯暑期社会实践',
+            detail: '调研材料学院团委赴挑战杯志愿服务情况，负责问卷调查、实地走访与数据分析。'
+          },
+          {
+            period: '2023.02 — 2023.06',
+            institution: '学院综合办公室学生助理',
+            detail: '协助老师完成学院各部门间沟通协调与日常会议组织工作。'
+          }
         ]
       }
     },
     labels: {
       skip: '跳到正文', photo: '照片', email: '电子邮箱', phone: '联系电话',
       navigation: '栏目导航', profile: '个人资料', unfilled: '待补充',
+      resumeNav: '求职简历 ↗', resumePageBtn: '在线求职简历 (PPTX) ↗', resumeDownloadBtn: '下载求职简历 (.pptx)',
       pageViews: '访问次数', viewUnit: '次', visitors: '访客人数', visitorUnit: '人',
       statisticsLoading: '访问统计加载中…', statisticsUnavailable: '访问统计暂不可用',
       logos: { xjtu: '西安交通大学', whut: '武汉理工大学' },
@@ -153,10 +183,10 @@ window.homepageContent = {
       name: 'Yujie Liu',
       position: 'Ph.D. Student',
       supervisor: 'Supervisor: Prof. Turab Lookman (Fellow of APS)',
-      badges: ['CPC Member', 'CET-6', 'GPA: 3.958/5', 'ML Prediction', 'LLM Inverse Design', 'AI Agent'],
+      badges: ['CPC Member', 'CET-6', 'GPA: 3.958/5', 'Materials Informatics', 'ML Prediction', 'LLM Inverse Design', 'AI Agent'],
       affiliations: [
         'School of Materials Science and Engineering, Xi\'an Jiaotong University',
-        'State Key Laboratory for Mechanical Behavior of Materials'
+        'State Key Laboratory for Mechanical Behavior of Materials / State Key Laboratory of Porous Metal Materials'
       ],
       emails: [
         { text: 'liu_yujie@stu.xjtu.edu.cn', address: 'liu_yujie@stu.xjtu.edu.cn' }
@@ -174,6 +204,14 @@ window.homepageContent = {
           'I am a Ph.D. student (direct Ph.D. track) in the School of Materials Science and Engineering at Xi\'an Jiaotong University, supervised by **Prof. Turab Lookman** (Fellow of the American Physical Society, APS, former Senior Scientist at Los Alamos National Laboratory). I received my Bachelor\'s degree in New Energy Materials and Devices from Wuhan University of Technology (recommended for exemption from the National Entrance Exam to XJTU).',
           'My research lies in **Materials Informatics**, focusing on making machine learning and large language models (LLMs) more accurate and more reliable in extrapolation for materials property prediction, and applying them to inverse materials design. My work follows three lines: (1) fast prediction models for lattice thermal conductivity and elastic properties, together with LLM-assisted design of ultralow-κ chalcogenides; (2) evaluating the out-of-distribution (OOD) generalization of LLMs in alloy mechanical property prediction, supported by an open-source alloy materials database; and (3) packaging these methods into scientific AI agents that automate the path from literature review and candidate screening to experimental planning. Results have appeared in ***Advanced Science*** (first author), ***Advanced Materials***, and ***Applied Physics Letters***.',
           'Beyond research, I follow AI coding tools and Vibe Coding closely, and have evolved my own workflow from a single agent to Kanban-driven multi-agent collaboration; related agent work received a National Second Prize at the CAET "AI + Education" Innovation Application Skills Competition. In my spare time, I enjoy basketball and music. Academic discussions and collaborations are always welcome!'
+        ],
+        skillsTitle: 'Technical Stack:',
+        skills: [
+          'Python (PyTorch / pymatgen / FastAPI)',
+          'TypeScript / React',
+          'Rust (Tauri)',
+          'Docker / PostgreSQL',
+          'AI Agent & MCP Development'
         ]
       },
       education: {
@@ -201,7 +239,7 @@ window.homepageContent = {
         items: [
           {
             period: '2025.09 - Present',
-            title: 'Large Language Models in Metal Materials: Property Prediction and Autonomous Design',
+            title: 'Large Language Models in Metal Materials: Property Prediction and Autonomous Design (incl. matdb)',
             role: 'Project Leader',
             content: 'Evaluating how well general-purpose LLMs predict alloy mechanical properties, with emphasis on their out-of-distribution (OOD) generalization to unfamiliar compositions, processing routes, and property ranges, and building matdb, an open-source alloy materials database that supports this research.',
             method: 'Quantifying the shift of test data from the training distribution with Wasserstein distances to build an OOD benchmark for LLM-based alloy property prediction, and comparing failure modes under unfamiliar composition/processing versus unprecedented property values; developing matdb on a Docker Compose stack (Web frontend, Backend API, PostgreSQL) covering aluminum alloys, HEAs, steels, and titanium alloys, with per-dataset access control, SHA-256 checksummed pinned-version downloads, baseline model prediction, and multi-objective composition inverse design APIs.',
@@ -226,7 +264,7 @@ window.homepageContent = {
           },
           {
             period: '2025.03 - Present',
-            title: 'Scientific AI Agents & Workflow Automation (Vibe Coding)',
+            title: 'Scientific AI Agents & Workflow Automation (Vibe Coding · incl. KappaPilot)',
             role: 'Project Leader',
             content: 'Bringing LLM agents into the research workflow, covering literature review, data analysis, materials design, and experimental planning. The flagship system **KappaPilot** extends the Ag-based ultralow-κ chalcogenide research above into automated materials design for this family.',
             method: 'Iterating across the Cursor → Augment Code → Trae/Qoder → Claude Code/Codex/OpenCode → WorkBuddy → Pi → Multica/Orca/AionUI toolchain, moving from single-agent use to Kanban-driven multi-agent collaboration. KappaPilot combines a Tauri desktop shell, the OpenCode agent runtime, and an authenticated browser gateway; it connects to OpenAlex, Materials Project, Zotero, and other sources via MCP, and links literature and crystal-data review, AI4Kappa thermal conductivity screening (300 K), inverse candidate generation, phonon and stability checks, and experimental proposals through editable workflows, scoped to Ag-based chalcogenides with at most four elements.',
@@ -241,11 +279,11 @@ window.homepageContent = {
           {
             period: '2021.01 - 2022.09',
             title: 'Carbon-Based Scaffolds for Phase-Separated Transport in Zinc-Air Battery Cathodes',
-            role: 'Project Leader',
+            role: 'National Undergraduate Innovation Program Leader',
             content: 'Fabricating dual-functional carbon-based porous scaffolds for phase-separated transport zinc-air battery cathodes and optimizing their preparation process.',
             method: 'Fabricating scaffolds by 3D printing, then tuning pore structure and electrochemical performance through freeze drying, carbonization, and electrodeposition.',
             results: [
-              'Authorized National Invention Patent: A method for preparing 3D-printed composite cathode for zinc-air batteries (Granted)'
+              'Authorized National Invention Patent: A method for preparing 3D-printed composite cathode for zinc-air batteries (Granted, Second Inventor)'
             ]
           }
         ]
@@ -278,13 +316,35 @@ window.homepageContent = {
           { period: '2024.12', institution: '**3rd Prize**, China Mobile Maker Marathon (XJTU–China Mobile Joint Research Institute AI+ Industry Application Track)', detail: '"Smart Thermal Future: AI-Driven Innovation in Thermal Interface Materials"' },
           { period: '2023 - 2024', institution: 'First-Class Academic Scholarship, Xi\'an Jiaotong University', detail: '' },
           { period: '2022', institution: 'Authorized National Invention Patent: A method for preparing 3D-printed composite cathode for zinc-air batteries', detail: 'Second Inventor, Granted' },
-          { period: '2020 - 2021', institution: 'National Encouragement Scholarship (Consecutive 2 Years)', detail: 'Wuhan University of Technology (2019–2020, 2020–2021)' }
+          { period: '2020 - 2021', institution: 'National Encouragement Scholarship (Consecutive 2 Years)', detail: 'Wuhan University of Technology (2019–2020, 2020–2021)' },
+          { period: '2020 - 2021', institution: 'Outstanding Student Leader, Wuhan University of Technology', detail: '2020–2021 Academic Year' }
+        ]
+      },
+      practice: {
+        title: 'Social Practice & Student Work',
+        items: [
+          {
+            period: '2025.09 - 2026.03',
+            institution: 'WSP — Re-employment Support for Full-Time Mothers',
+            detail: 'Built AI agents on the Coze platform for resume generation, job search, job recommendation, and labor-regulation consultation to assist full-time mothers returning to work.'
+          },
+          {
+            period: '2024.07 - 2024.09',
+            institution: '"Challenge Cup" Summer Social Practice',
+            detail: 'Investigated volunteer services organized by the School Youth League Committee for the Challenge Cup, responsible for questionnaire surveys, field visits, and data analysis.'
+          },
+          {
+            period: '2023.02 - 2023.06',
+            institution: 'Student Assistant, School General Office',
+            detail: 'Assisted faculty with inter-departmental communication, coordination, and routine meeting organization across the School.'
+          }
         ]
       }
     },
     labels: {
       skip: 'Skip to content', photo: 'Photo', email: 'Email', phone: 'Phone',
       navigation: 'Page Navigation', profile: 'Personal Information', unfilled: 'TBD',
+      resumeNav: 'Resume (PPTX) ↗', resumePageBtn: 'Interactive Resume (PPTX) ↗', resumeDownloadBtn: 'Download Resume (.pptx)',
       pageViews: 'Page Views', viewUnit: '', visitors: 'Visitors', visitorUnit: '',
       statisticsLoading: 'Loading visitor statistics...', statisticsUnavailable: 'Visitor statistics unavailable',
       logos: { xjtu: 'Xi\'an Jiaotong University', whut: 'Wuhan University of Technology' },

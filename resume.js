@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const STORAGE_KEY = 'resume_ppt_edits_v1';
+  const STORAGE_KEY = 'resume_ppt_edits_v2';
   const editToggle = document.getElementById('resume-edit-toggle');
   const resetBtn = document.getElementById('resume-reset-btn');
   const exportPptxBtn = document.getElementById('resume-export-pptx');
@@ -133,26 +133,26 @@
       const addProj = (slide, topCm, hCm, prefix, resultKeys) => {
         addDot(slide, topCm);
         slide.addText(val(`${prefix}_title`), {
-          x: cm(1.02), y: cm(topCm), w: cm(13.7), h: cm(0.48),
-          fontFace: 'Microsoft YaHei', fontSize: 10.5, bold: true, color: DARK, margin: 0
+          x: cm(1.02), y: cm(topCm), w: cm(13.75), h: cm(0.50),
+          fontFace: 'Microsoft YaHei', fontSize: 10.2, bold: true, color: DARK, margin: 0
         });
         slide.addText(val(`${prefix}_period`), {
-          x: cm(14.75), y: cm(topCm), w: cm(3.65), h: cm(0.48),
+          x: cm(14.80), y: cm(topCm), w: cm(3.60), h: cm(0.50),
           fontFace: 'Microsoft YaHei', fontSize: 10, color: BLUE, align: 'right', margin: 0
         });
         const runs = [
-          { text: '• 研究内容：', options: { bold: true, fontSize: 9.4, fontFace: 'SimSun', color: DARK } },
-          { text: val(`${prefix}_content`) + '\n', options: { fontSize: 9.4, fontFace: 'SimSun', color: DARK } },
-          { text: '• 研究方法：', options: { bold: true, fontSize: 9.4, fontFace: 'SimSun', color: DARK } },
-          { text: val(`${prefix}_method`) + '\n', options: { fontSize: 9.4, fontFace: 'SimSun', color: DARK } },
-          { text: '• 工作成果：', options: { bold: true, fontSize: 9.4, fontFace: 'SimSun', color: DARK } }
+          { text: '• 研究内容：', options: { bold: true, fontSize: 9.3, fontFace: 'SimSun', color: DARK } },
+          { text: val(`${prefix}_content`) + '\n', options: { fontSize: 9.3, fontFace: 'SimSun', color: DARK } },
+          { text: '• 研究方法：', options: { bold: true, fontSize: 9.3, fontFace: 'SimSun', color: DARK } },
+          { text: val(`${prefix}_method`) + '\n', options: { fontSize: 9.3, fontFace: 'SimSun', color: DARK } },
+          { text: '• 工作成果：', options: { bold: true, fontSize: 9.3, fontFace: 'SimSun', color: DARK } }
         ];
         if (resultKeys.length === 1) {
-          runs.push({ text: val(resultKeys[0]), options: { fontSize: 9.4, fontFace: 'SimSun', color: DARK } });
+          runs.push({ text: val(resultKeys[0]), options: { fontSize: 9.3, fontFace: 'SimSun', color: DARK } });
         } else {
-          runs.push({ text: '\n', options: { fontSize: 9.4 } });
+          runs.push({ text: '\n', options: { fontSize: 9.3 } });
           for (const rk of resultKeys) {
-            runs.push({ text: `  - ${val(rk)}\n`, options: { fontSize: 9.0, fontFace: 'SimSun', color: DARK } });
+            runs.push({ text: `  - ${val(rk)}\n`, options: { fontSize: 8.9, fontFace: 'SimSun', color: DARK } });
           }
         }
         slide.addText(runs, {
@@ -191,29 +191,29 @@
           });
         }
         s1.addText(val(`${prefix}_courses`), {
-          x: cm(0.85), y: cm(topCm + 0.52), w: cm(17.55), h: cm(0.56),
-          fontFace: 'SimSun', fontSize: 9.2, color: MUTED, margin: 0
+          x: cm(0.85), y: cm(topCm + 0.50), w: cm(17.55), h: cm(0.82),
+          fontFace: 'SimSun', fontSize: 9.0, color: MUTED, valign: 'top', margin: 0
         });
       };
-      addEdu(4.22, 'edu1');
-      addEdu(5.60, 'edu2');
+      addEdu(4.20, 'edu1');
+      addEdu(5.65, 'edu2');
 
-      addSection(s1, val('s1_proj_title'), 6.85);
-      addDashLine(s1, 7.82, 18.8);
-      addProj(s1, 7.58, 6.00, 'p1', ['p1_r1', 'p1_r2', 'p1_r3']);
-      addProj(s1, 13.78, 5.75, 'p2', ['p2_r1', 'p2_r2', 'p2_r3']);
-      addProj(s1, 19.72, 7.05, 'p3', ['p3_r1', 'p3_r2', 'p3_r3']);
+      addSection(s1, val('s1_proj_title'), 6.95);
+      addDashLine(s1, 7.90, 18.2);
+      addProj(s1, 7.68, 5.95, 'p1', ['p1_r1', 'p1_r2', 'p1_r3']);
+      addProj(s1, 13.80, 5.75, 'p2', ['p2_r1', 'p2_r2', 'p2_r3']);
+      addProj(s1, 19.72, 7.15, 'p3', ['p3_r1', 'p3_r2', 'p3_r3']);
 
       // Slide 2
       const s2 = pptx.addSlide();
       addSection(s2, val('s2_proj_title'), 0.55);
-      addDashLine(s2, 1.45, 2.3);
+      addDashLine(s2, 1.45, 1.75);
       addProj(s2, 1.25, 2.75, 'p4', ['p4_r1']);
 
       addSection(s2, val('s2_pub_title'), 4.18);
       const pubRuns = ['pub1', 'pub2', 'pub3', 'pub4', 'pub5', 'pub6', 'pub7'].map(k => ({
         text: val(k) + '\n',
-        options: { fontFace: 'Times New Roman', fontSize: 9.0, color: DARK }
+        options: { fontFace: 'Times New Roman', fontSize: 8.85, color: DARK }
       }));
       s2.addText(pubRuns, {
         x: cm(0.65), y: cm(4.82), w: cm(17.75), h: cm(6.75),
@@ -223,17 +223,17 @@
       addSection(s2, val('s2_awd_title'), 11.75);
       const awdRuns = ['awd1', 'awd2', 'awd3', 'awd4', 'awd5', 'awd6'].map(k => ({
         text: `• ${val(k)}\n`,
-        options: { fontFace: 'SimSun', fontSize: 9.5, color: DARK }
+        options: { fontFace: 'SimSun', fontSize: 9.4, color: DARK }
       }));
       s2.addText(awdRuns, {
-        x: cm(0.65), y: cm(12.40), w: cm(17.75), h: cm(4.45),
+        x: cm(0.65), y: cm(12.40), w: cm(17.75), h: cm(4.65),
         valign: 'top', margin: 0, lineSpacingMultiple: 1.15
       });
 
-      addSection(s2, val('s2_prac_title'), 17.05);
-      addDashLine(s2, 17.90, 3.85);
+      addSection(s2, val('s2_prac_title'), 17.20);
+      addDashLine(s2, 18.05, 3.85);
       ['pr1', 'pr2', 'pr3'].forEach((pr, idx) => {
-        const top = 17.72 + idx * 1.48;
+        const top = 17.87 + idx * 1.48;
         addDot(s2, top);
         s2.addText(val(`${pr}_title`), {
           x: cm(1.02), y: cm(top), w: cm(13.5), h: cm(0.48),
@@ -249,11 +249,11 @@
         });
       });
 
-      addSection(s2, val('s2_hobby_title'), 22.55);
+      addSection(s2, val('s2_hobby_title'), 22.70);
       s2.addText([
         { text: `• ${val('hob1')}\n`, options: { fontFace: 'SimSun', fontSize: 9.6, color: DARK } },
         { text: `• ${val('hob2')}`, options: { fontFace: 'SimSun', fontSize: 9.6, color: DARK } }
-      ], { x: cm(0.65), y: cm(23.22), w: cm(17.75), h: cm(2.20), valign: 'top', margin: 0, lineSpacingMultiple: 1.18 });
+      ], { x: cm(0.65), y: cm(23.37), w: cm(17.75), h: cm(2.20), valign: 'top', margin: 0, lineSpacingMultiple: 1.18 });
 
       await pptx.writeFile({ fileName: '刘宇杰_求职简历_自定义.pptx' });
       showStatus('已导出当前编辑为 PPTX');
