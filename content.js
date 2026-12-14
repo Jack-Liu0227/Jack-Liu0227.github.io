@@ -71,7 +71,7 @@ window.homepageContent = {
             title: '基于机器学习与大语言模型的材料性质预测与逆向设计',
             role: '课题负责人',
             content: '建立晶格热导率与弹性性质的机器学习快速预测模型，并在此基础上以大语言模型辅助逆向设计超低晶格热导率硫族化物。',
-            method: '提出物理信息机器学习模型 PINK 预测晶格热导率，利用卷积神经网络（CNN）预测无机晶体弹性性质；以晶体图神经网络（GNN）作为性质筛选器，结合大语言模型生成候选结构，完成超低晶格热导率硫族化物的逆向设计。',
+            method: '采用物理信息机器学习（PINK）预测晶格热导率，利用卷积神经网络（CNN）预测无机晶体弹性性质；结合晶体图神经网络（GNN）性质预测模型与大语言模型，完成超低晶格热导率硫族化物的筛选与逆向设计。',
             results: [
               '**Yujie Liu**, Congran Jia, Yuzhou Hao, Xuejie Li, Yang Wang, Artem R. Oganov, Jun Sun, Xiangdong Ding, Turab Lookman*, Zhibin Gao*. **LLM-Assisted Design of Ultralow-κ Chalcogenides**. ***Advanced Science***, 2026: e78175. [DOI: 10.1002/advs.78175](https://doi.org/10.1002/advs.78175) <span class="paper-tag">一作 · 顶刊</span>',
               '**Yujie Liu**, Xiaoying Wang, Yuzhou Hao, Xuejie Li, Jun Sun, Turab Lookman, Xiangdong Ding, Zhibin Gao*. **PINK: physical-informed machine learning for lattice thermal conductivity**. *Journal of Materials Informatics*, 2025, 5: 12. [DOI: 10.20517/jmi.2024.86](https://doi.org/10.20517/jmi.2024.86) | [arXiv:2503.17060](https://arxiv.org/abs/2503.17060) <span class="paper-tag">一作</span>',
@@ -96,7 +96,7 @@ window.homepageContent = {
             period: '2021.01 — 2022.09',
             title: '碳基材料用于分相传输 Zn 空气电池正极',
             role: '课题负责人',
-            content: '面向锌空气电池正极，设计具有分相传输通道的碳基双功能多孔骨架。',
+            content: '制备用于分相传输锌空气电池正极的碳基双功能多孔骨架，并优化其制备工艺。',
             method: '采用 3D 打印成型，结合冷冻干燥、碳化与电沉积工艺，调控骨架孔结构与电化学性能。',
             results: [
               '国家授权发明专利一项：《一种基于 3D 打印的锌空气电池复合正极的制备方法》（已授权）'
@@ -217,7 +217,7 @@ window.homepageContent = {
             title: 'Materials Property Prediction and Inverse Design via Machine Learning and LLMs',
             role: 'Project Leader',
             content: 'Building machine learning models for fast prediction of lattice thermal conductivity and elastic properties, and on this basis using LLMs to assist the inverse design of ultralow-κ chalcogenides.',
-            method: 'Proposing PINK, a physics-informed machine learning model for lattice thermal conductivity, and using convolutional neural networks (CNN) to predict elastic properties of inorganic crystals; combining crystal graph neural networks (GNN) as property screeners with LLM-generated candidate structures to inversely design ultralow-κ chalcogenides.',
+            method: 'Applying physics-informed machine learning (PINK) to predict lattice thermal conductivity and convolutional neural networks (CNN) to predict elastic properties of inorganic crystals; combining crystal graph neural network (GNN) property models with LLMs for the screening and inverse design of ultralow-κ chalcogenides.',
             results: [
               '**Yujie Liu**, Congran Jia, Yuzhou Hao, Xuejie Li, Yang Wang, Artem R. Oganov, Jun Sun, Xiangdong Ding, Turab Lookman*, Zhibin Gao*. **LLM-Assisted Design of Ultralow-κ Chalcogenides**. ***Advanced Science***, 2026: e78175. [DOI: 10.1002/advs.78175](https://doi.org/10.1002/advs.78175) <span class="paper-tag">First Author · Top Journal</span>',
               '**Yujie Liu**, Xiaoying Wang, Yuzhou Hao, Xuejie Li, Jun Sun, Turab Lookman, Xiangdong Ding, Zhibin Gao*. **PINK: physical-informed machine learning for lattice thermal conductivity**. *Journal of Materials Informatics*, 2025, 5: 12. [DOI: 10.20517/jmi.2024.86](https://doi.org/10.20517/jmi.2024.86) | [arXiv:2503.17060](https://arxiv.org/abs/2503.17060) <span class="paper-tag">First Author</span>',
@@ -242,7 +242,7 @@ window.homepageContent = {
             period: '2021.01 - 2022.09',
             title: 'Carbon-Based Scaffolds for Phase-Separated Transport in Zinc-Air Battery Cathodes',
             role: 'Project Leader',
-            content: 'Designing dual-functional carbon-based porous scaffolds with phase-separated transport channels for zinc-air battery cathodes.',
+            content: 'Fabricating dual-functional carbon-based porous scaffolds for phase-separated transport zinc-air battery cathodes and optimizing their preparation process.',
             method: 'Fabricating scaffolds by 3D printing, then tuning pore structure and electrochemical performance through freeze drying, carbonization, and electrodeposition.',
             results: [
               'Authorized National Invention Patent: A method for preparing 3D-printed composite cathode for zinc-air batteries (Granted)'
