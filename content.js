@@ -57,12 +57,13 @@ window.homepageContent = {
             period: '2025.09 — 至今',
             title: '大语言模型在金属材料中的性能预测与设计',
             role: '课题负责人',
-            content: '利用大语言模型增强金属材料性能预测与自主设计。',
-            method: '利用通用大语言模型预测金属力学性能，结合 Wasserstein 距离量化分布外（OOD）数据严重程度并构建泛化基准；通过数据驱动和大模型结合实现新材料自主发现。',
+            content: '利用大语言模型增强金属材料性能预测与自主设计，并构建面向铝合金、高熵合金（HEA）、钢与钛合金的开源金属材料数据库与预测逆向设计平台 matdb。',
+            method: '利用通用大语言模型预测金属力学性能，结合 Wasserstein 距离量化分布外（OOD）数据严重程度并构建泛化基准，通过数据驱动与大模型结合实现新材料自主发现；同时基于 Web + 后端服务 + PostgreSQL（Docker Compose）全栈架构开发 matdb 平台，整合公开与按数据集授权工作区、固定版本分片校验下载、经验性质估算、分组留出验证基线预测、多目标逆向设计及 API Key 审批配额管理。',
             results: [
               'Turab Lookman*, **Yujie Liu**, Zhibin Gao*. **Materials informatics: Emergence to autonomous discovery in the age of ai**. ***Advanced Materials***, 2026, 38(29): e2515941. [DOI: 10.1002/adma.202515941](https://doi.org/10.1002/adma.202515941) <span class="paper-tag">二作 · 顶刊</span> <span class="paper-tag hot">高被引</span>',
               '**Yujie Liu**, et al. **Quantifying Out-of-Distribution Data Severity with Wasserstein Distances: Benchmarking Large Language Models for Alloy Property Prediction** (*Under peer review*, 2026) <span class="paper-tag review">审稿中</span>',
-              '**Yujie Liu**, et al. **Machine Learning for Materials Fails Differently on Unfamiliar Composition and Processing than on Unprecedented Properties** (*Under peer review*, 2026) <span class="paper-tag review">审稿中</span>'
+              '**Yujie Liu**, et al. **Machine Learning for Materials Fails Differently on Unfamiliar Composition and Processing than on Unprecedented Properties** (*Under peer review*, 2026) <span class="paper-tag review">审稿中</span>',
+              '开源金属材料数据库与性能预测逆向设计平台 **matdb**：[Jack-Liu0227/AlloyDatabase](https://github.com/Jack-Liu0227/AlloyDatabase)（支持铝合金/HEA/钢/钛合金检索、SHA-256 校验下载、单点预测与多目标成分逆向设计） <span class="paper-tag">开源平台</span>'
             ]
           },
           {
@@ -78,34 +79,13 @@ window.homepageContent = {
             ]
           },
           {
-            period: '2026.12 — 至今',
-            title: 'KappaPilot：本地优先、模型无关的热导率研究 AI 智能体',
-            role: '核心开发者',
-            content: '面向 macOS、Windows 与 Linux 的热导率研究工作区与智能体系统，在统一工作区中串联晶体结构、热输运证据、候选材料与实验方案研究，并将输入数据、代码、图表、日志与证据局限性一并留痕保存（内置 Ag 基硫族化合物热输运示例）。',
-            method: '结合 Tauri 桌面应用、OpenCode 智能体运行时与带身份认证的浏览器网关（osd 服务端与终端客户端），支持中英文切换、自定义/本地模型服务商、MCP 连接器（文献检索、OpenAlex、Materials Project、Zotero、Docling、PubChem、Hugging Face 等）及可编辑科研工作流，覆盖文献数据调研、数据分析、AI4Kappa 300 K 候选筛选、逆向结构生成、声子与稳定性模拟校验及实验方案起草。',
-            results: [
-              '开源代码仓库：[Jack-Liu0227/KappaPilot](https://github.com/Jack-Liu0227/KappaPilot) <span class="paper-tag">开源项目</span>',
-              '实现跨对话任务看板、工作流模板库、交互式三维晶体结构预览及严格区分模型估算/输运模拟/实验测量/未执行方案的科学核查工作流。'
-            ]
-          },
-          {
-            period: '2026.11 — 至今',
-            title: 'matdb：金属材料数据库与性能预测逆向设计平台',
-            role: '项目开发者',
-            content: '提供铝合金、高熵合金（HEA）、钢与钛合金成分、性能观测、来源与数据集检索的中英文双语材料数据库平台，支持公开资料库免登录浏览与受限资料库按数据集授权访问。',
-            method: '采用 Web 前端 + 后端服务 + PostgreSQL 的 Docker Compose 全栈架构，支持固定版本清单分片校验下载、经验性质估算、带分组留出验证说明的成分研究基线模型预测及多目标逆向设计接口；配套后台数据集授权与模型训练发布（/admin/access、/admin/model-training）、程序 API Key 审批配额及结构化数据字典文档体系。',
-            results: [
-              '开源代码仓库：[Jack-Liu0227/AlloyDatabase](https://github.com/Jack-Liu0227/AlloyDatabase) <span class="paper-tag">开源项目</span>',
-              '打通网页端账号会话与程序 API 查询、SHA-256 校验分片下载、单点预测及多目标成分逆向设计全流程。'
-            ]
-          },
-          {
             period: '2025.03 — 至今',
             title: '科研 AI Agent 智能体架构与自动化工作流 (Vibe Coding)',
             role: '课题负责人',
-            content: '聚焦多 Agent 协同体系、交小智平台及 Scimaster 科研智能体大赛获奖成果。',
-            method: '深度实践 Cursor → Augment Code → Trae/Qoder → Claude Code/Codex/Opencode → WorkBuddy → Pi → Multica/Orca/AionUI 工具链，实现任务看板驱动的端到端自动化科研流水线。',
+            content: '聚焦多 Agent 协同体系、面向 Ag 基硫族化物低晶格热导率材料设计的本地优先科研智能体 **KappaPilot**、交小智平台及 Scimaster 科研智能体大赛获奖成果。',
+            method: '深度实践 Cursor → Augment Code → Trae/Qoder → Claude Code/Codex/Opencode → WorkBuddy → Pi → Multica/Orca/AionUI 工具链，构建任务看板驱动的端到端自动化科研流水线；其中 **KappaPilot** 结合 Tauri 桌面应用、OpenCode 运行时与带身份认证的浏览器网关（osd），集成自定义/本地模型、MCP 连接器（文献检索、OpenAlex、Materials Project、Zotero、Docling 等）及可编辑科研工作流，围绕最多四元素的 Ag 基硫族化合物体系（默认 300 K）串联文献与晶体调研、AI4Kappa 筛选、候选结构逆向生成、声子/稳定性模拟校验与实验方案起草。',
             results: [
+              '开源热导率研究 AI 智能体 **KappaPilot**：[Jack-Liu0227/KappaPilot](https://github.com/Jack-Liu0227/KappaPilot)（聚焦 Ag 基硫族化物低晶格热导率材料设计，提供三维晶体结构预览、跨对话任务看板与全流程证据留痕） <span class="paper-tag">开源智能体</span>',
               '“AI+教育”创新应用技能大赛（中国教育技术协会）全国**二等奖**：《启途智学——与AI共成长，启发新思维》（团队负责人，大学生AI创新创业组 · 大学生OPC创新创业 AI Agent，2026年11月）',
               '“AI+教育”创新应用技能大赛（中国教育技术协会）全国**二等奖**：《览籍智研——个人科研辅助 Agent》（团队成员，AI+教科研服务创新赛道，2026年11月）',
               '玻尔 + SciMaster 科研智能体开发大赛——ResearchMind 队（**优秀奖**，2026年1月）',
@@ -223,12 +203,13 @@ window.homepageContent = {
             period: '2025.09 - Present',
             title: 'Large Language Models in Metal Materials: Property Prediction and Autonomous Design',
             role: 'Project Leader',
-            content: 'Utilizing foundation models to enhance metal material property prediction and autonomous design.',
-            method: 'Employing general-purpose LLMs to predict mechanical behavior, quantifying out-of-distribution (OOD) severity with Wasserstein distances, and discovering novel materials via data-driven foundation model workflows.',
+            content: 'Utilizing foundation models to enhance metal material property prediction and autonomous design, alongside building matdb, an open-source bilingual alloy materials database and property prediction/inverse design platform covering aluminum alloys, HEAs, steels, and titanium alloys.',
+            method: 'Employing general-purpose LLMs to predict mechanical behavior, quantifying out-of-distribution (OOD) severity with Wasserstein distances, and discovering novel materials via data-driven foundation model workflows; additionally building matdb on a Docker Compose stack (Web, Backend API, PostgreSQL) with per-dataset access control, SHA-256 checksummed pinned downloads, empirical estimation, group-holdout baseline predictions, multi-target inverse design, and API key quota governance.',
             results: [
               'Turab Lookman*, **Yujie Liu**, Zhibin Gao*. **Materials informatics: Emergence to autonomous discovery in the age of ai**. ***Advanced Materials***, 2026, 38(29): e2515941. [DOI: 10.1002/adma.202515941](https://doi.org/10.1002/adma.202515941) <span class="paper-tag">Second Author · Top Journal</span> <span class="paper-tag hot">Highly Cited</span>',
               '**Yujie Liu**, et al. **Quantifying Out-of-Distribution Data Severity with Wasserstein Distances: Benchmarking Large Language Models for Alloy Property Prediction** (*Under peer review*, 2026) <span class="paper-tag review">Under Review</span>',
-              '**Yujie Liu**, et al. **Machine Learning for Materials Fails Differently on Unfamiliar Composition and Processing than on Unprecedented Properties** (*Under peer review*, 2026) <span class="paper-tag review">Under Review</span>'
+              '**Yujie Liu**, et al. **Machine Learning for Materials Fails Differently on Unfamiliar Composition and Processing than on Unprecedented Properties** (*Under peer review*, 2026) <span class="paper-tag review">Under Review</span>',
+              'Open-source alloy materials database and prediction platform **matdb**: [Jack-Liu0227/AlloyDatabase](https://github.com/Jack-Liu0227/AlloyDatabase) (alloy query, checksummed dataset downloads, single-point prediction, and multi-objective inverse design) <span class="paper-tag">Open Source</span>'
             ]
           },
           {
@@ -244,34 +225,13 @@ window.homepageContent = {
             ]
           },
           {
-            period: '2026.12 - Present',
-            title: 'KappaPilot: Local-First, Model-Agnostic AI Agent for Thermal Conductivity Research',
-            role: 'Core Developer',
-            content: 'A cross-platform (macOS, Windows, Linux) thermal conductivity research workspace and AI agent system unifying crystal structures, thermal transport evidence, candidate materials, and experimental plans while preserving inputs, code, figures, logs, and explicit evidence gaps alongside each result (bundled with an Ag-chalcogenide thermal workflow).',
-            method: 'Combines a Tauri desktop shell, OpenCode agent runtime, and an authenticated browser gateway (osd headless server & terminal client), supporting bilingual EN/ZH UI, custom/local model endpoints, curated MCP connectors (literature search, OpenAlex, Materials Project, Zotero, Docling, PubChem, Hugging Face), and editable workflows covering literature review, thermal data analysis, AI4Kappa 300 K candidate screening, inverse structure generation, phonon/stability validation checks, and experimental proposals.',
-            results: [
-              'Open-source repository: [Jack-Liu0227/KappaPilot](https://github.com/Jack-Liu0227/KappaPilot) <span class="paper-tag">Open Source</span>',
-              'Features a cross-conversation tasks board, reusable workflow library, interactive 3D crystal structure preview, and scientific verification rules separating estimates, simulations, measurements, and proposed protocols.'
-            ]
-          },
-          {
-            period: '2026.11 - Present',
-            title: 'matdb: Alloy Materials Database & Property Prediction Platform',
-            role: 'Developer',
-            content: 'A bilingual (EN/ZH) alloy materials database and modeling platform covering aluminum alloys, high-entropy alloys (HEAs), steels, and titanium alloys, providing open dataset browsing without login alongside per-dataset authorized workspaces.',
-            method: 'Built on a full-stack Docker Compose architecture (Web frontend, Backend API, and PostgreSQL), supporting pinned-version manifest downloads with SHA-256 verification, empirical property estimation, group-holdout-validated composition baseline predictions, multi-target inverse design, admin access/model-training consoles (/admin/access, /admin/model-training), and API key approval/quota workflows.',
-            results: [
-              'Open-source repository: [Jack-Liu0227/AlloyDatabase](https://github.com/Jack-Liu0227/AlloyDatabase) <span class="paper-tag">Open Source</span>',
-              'Delivers unified web-session and programmatic API workflows for alloy query, checksummed dataset downloads, property prediction, and multi-objective inverse composition design.'
-            ]
-          },
-          {
             period: '2025.03 - Present',
             title: 'Scientific AI Agents & Workflow Automation (Vibe Coding)',
             role: 'Project Leader',
-            content: 'Multi-agent collaborative pipelines, the Jiao-Xiao-Zhi platform assistant, and award-winning Scimaster scientific agent system.',
-            method: 'Extensively leveraging: Cursor → Augment Code → Trae/Qoder → Claude Code/Codex/Opencode → WorkBuddy → Pi → Multica/Orca/AionUI for end-to-end automated research Kanban pipelines.',
+            content: 'Multi-agent collaborative pipelines, **KappaPilot**—a local-first scientific AI agent tailored for designing Ag-based chalcogenides with ultralow lattice thermal conductivity—alongside the Jiao-Xiao-Zhi platform assistant and award-winning Scimaster agent systems.',
+            method: 'Extensively leveraging Cursor → Augment Code → Trae/Qoder → Claude Code/Codex/Opencode → WorkBuddy → Pi → Multica/Orca/AionUI for end-to-end automated research Kanban pipelines; **KappaPilot** combines a Tauri desktop shell, OpenCode runtime, and authenticated browser gateway (osd) with custom/local models and MCP connectors (OpenAlex, Materials Project, Zotero, Docling, etc.) to connect literature/crystal review, AI4Kappa 300 K screening, inverse candidate generation, phonon/stability checks, and experimental proposals for Ag-based chalcogenides (up to four elements).',
             results: [
+              'Open-source thermal conductivity AI agent **KappaPilot**: [Jack-Liu0227/KappaPilot](https://github.com/Jack-Liu0227/KappaPilot) (focused on designing low-lattice-thermal-conductivity Ag-based chalcogenides with 3D crystal preview, cross-conversation tasks board, and traceable scientific evidence) <span class="paper-tag">Open-Source Agent</span>',
               'National **Second Prize**, "AI + Education" Innovation Application Skills Competition (CAET): "Qitu Zhixue: Growing with AI, Inspiring New Thinking" (Team Leader, University OPC AI Agent Track, Nov. 2026)',
               'National **Second Prize**, "AI + Education" Innovation Application Skills Competition (CAET): "Lanjing Zhiyan: Personal Research Assistant Agent" (Team Member, AI + Education & Research Service Track, Nov. 2026)',
               'Bohr + SciMaster Scientific AI Agent Development Contest — ResearchMind Team (**Excellence Award**, Jan. 2026)',
