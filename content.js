@@ -26,8 +26,8 @@ window.homepageContent = {
         title: '个人简介',
         paragraphs: [
           '我是西安交通大学材料科学与工程学院硕博连读研究生，导师为 **Turab Lookman 教授**（美国物理学会会士 APS Fellow，前美国洛斯阿拉莫斯国家实验室资深科学家）。本科毕业于武汉理工大学新能源材料与器件专业（保研至西安交通大学）。',
-          '我的主要研究方向为**机器学习模型预测**以及**大语言模型在材料中的性能预测与逆向设计**，紧密围绕材料信息学（Materials Informatics）前沿。致力于结合数据驱动算法、高通量计算与大语言模型（LLMs），解决先进金属材料与功能晶体的关键性能预测、分布外泛化（OOD）及新型材料的自主逆向发现问题。已在 ***Advanced Science***（第一作者）、***Advanced Materials***、***Applied Physics Letters*** 等顶级期刊发表多篇高水平论文。',
-          '学术之外：我热爱前沿 AI 技术的探索与 Vibe Coding 智能开发工作流，长期实践从单一 Agent 到多 Agent 协同任务看板架构，致力于打造端到端个人科研智能体（AI Agent）以实现自动化工作流，相关作品获中国教育技术协会“AI+教育”创新应用技能大赛全国二等奖；平时喜欢运动（篮球）和听音乐，保持积极乐观的生活态度。很高兴认识各位学术同仁与朋友，欢迎交流探讨！'
+          '我的研究方向为**材料信息学（Materials Informatics）**，关注如何提高机器学习与大语言模型（LLMs）在材料性能预测中的准确性与外推能力，并将其用于新材料的逆向设计。目前的工作沿三条主线展开：一是建立晶格热导率与弹性性质的快速预测模型，并以大语言模型辅助设计超低晶格热导率硫族化物；二是评估大语言模型在合金力学性能预测中的分布外（OOD）泛化能力，同时建设开源金属材料数据库作为数据基础；三是将上述方法封装为科研智能体，使文献调研、候选筛选到实验方案起草的流程自动化。相关成果发表于 ***Advanced Science***（第一作者）、***Advanced Materials***、***Applied Physics Letters*** 等期刊。',
+          '科研之外，我长期关注 AI 编程工具与 Vibe Coding 开发方式，个人工作流从单一 Agent 逐步迭代到多 Agent 任务看板协同，相关智能体作品获中国教育技术协会“AI+教育”创新应用技能大赛全国二等奖。平时喜欢打篮球、听音乐。欢迎各位学术同仁与朋友交流合作！'
         ]
       },
       education: {
@@ -57,23 +57,23 @@ window.homepageContent = {
             period: '2025.09 — 至今',
             title: '大语言模型在金属材料中的性能预测与设计',
             role: '课题负责人',
-            content: '利用大语言模型增强金属材料性能预测与自主设计，并构建面向铝合金、高熵合金（HEA）、钢与钛合金的开源金属材料数据库与预测逆向设计平台 matdb。',
-            method: '利用通用大语言模型预测金属力学性能，结合 Wasserstein 距离量化分布外（OOD）数据严重程度并构建泛化基准，通过数据驱动与大模型结合实现新材料自主发现；同时基于 Web + 后端服务 + PostgreSQL（Docker Compose）全栈架构开发 matdb 平台，整合公开与按数据集授权工作区、固定版本分片校验下载、经验性质估算、分组留出验证基线预测、多目标逆向设计及 API Key 审批配额管理。',
+            content: '评估通用大语言模型对合金力学性能的预测能力，重点刻画其面对陌生成分、工艺与性能区间时的分布外（OOD）泛化表现，并建设支撑该研究的开源金属材料数据库 matdb。',
+            method: '以 Wasserstein 距离量化测试数据相对训练分布的偏移程度，构建大语言模型合金性能预测的 OOD 基准，并对比“陌生成分/工艺”与“前所未有的性能值”两类外推场景下的失效模式；基于 Web 前端 + 后端服务 + PostgreSQL（Docker Compose）开发 matdb，收录铝合金、高熵合金（HEA）、钢与钛合金数据，提供按数据集授权访问、SHA-256 校验的固定版本下载、基线模型预测与多目标成分逆向设计接口。',
             results: [
               'Turab Lookman*, **Yujie Liu**, Zhibin Gao*. **Materials informatics: Emergence to autonomous discovery in the age of ai**. ***Advanced Materials***, 2026, 38(29): e2515941. [DOI: 10.1002/adma.202515941](https://doi.org/10.1002/adma.202515941) <span class="paper-tag">二作 · 顶刊</span> <span class="paper-tag hot">高被引</span>',
               '**Yujie Liu**, et al. **Quantifying Out-of-Distribution Data Severity with Wasserstein Distances: Benchmarking Large Language Models for Alloy Property Prediction** (*Under peer review*, 2026) <span class="paper-tag review">审稿中</span>',
               '**Yujie Liu**, et al. **Machine Learning for Materials Fails Differently on Unfamiliar Composition and Processing than on Unprecedented Properties** (*Under peer review*, 2026) <span class="paper-tag review">审稿中</span>',
-              '开源金属材料数据库与性能预测逆向设计平台 **matdb**：[Jack-Liu0227/AlloyDatabase](https://github.com/Jack-Liu0227/AlloyDatabase)（支持铝合金/HEA/钢/钛合金检索、SHA-256 校验下载、单点预测与多目标成分逆向设计） <span class="paper-tag">开源平台</span>'
+              '开源金属材料数据库 **matdb**：[Jack-Liu0227/AlloyDatabase](https://github.com/Jack-Liu0227/AlloyDatabase)（铝合金 / HEA / 钢 / 钛合金数据检索、校验下载、性能预测与多目标逆向设计） <span class="paper-tag">开源平台</span>'
             ]
           },
           {
             period: '2023.09 — 2025.09',
             title: '基于机器学习与大语言模型的材料性质预测与逆向设计',
             role: '课题负责人',
-            content: '机器学习模型快速预测晶格热导率与力学弹性性质，大语言模型辅助超低晶格热导率硫属化物材料逆向设计。',
-            method: '利用晶体图卷积网络（GNN）与深度卷积神经网络（CNN）训练性质预测模型，结合大语言模型实现新型功能晶体结构的筛选与逆向发现。',
+            content: '建立晶格热导率与弹性性质的机器学习快速预测模型，并在此基础上以大语言模型辅助逆向设计超低晶格热导率硫族化物。',
+            method: '提出物理信息机器学习模型 PINK 预测晶格热导率，利用卷积神经网络（CNN）预测无机晶体弹性性质；以晶体图神经网络（GNN）作为性质筛选器，结合大语言模型生成候选结构，完成超低晶格热导率硫族化物的逆向设计。',
             results: [
-              '**Yujie Liu**, Congran Jia, Yuzhou Hao, Xuejie Li, Yang Wang, Artem R. Oganov, Jun Sun, Xiangdong Ding, Turab Lookman*, Zhibin Gao*. **LLM-Assisted Design of Ultralow-κ Chalcogenides**. ***Advanced Science***, 2026: e78175. [DOI: 10.1002/advs.78175](https://doi.org/10.1002/advs.78175) <span class="paper-tag">顶刊一作 · 匹配最新论文</span>',
+              '**Yujie Liu**, Congran Jia, Yuzhou Hao, Xuejie Li, Yang Wang, Artem R. Oganov, Jun Sun, Xiangdong Ding, Turab Lookman*, Zhibin Gao*. **LLM-Assisted Design of Ultralow-κ Chalcogenides**. ***Advanced Science***, 2026: e78175. [DOI: 10.1002/advs.78175](https://doi.org/10.1002/advs.78175) <span class="paper-tag">一作 · 顶刊</span>',
               '**Yujie Liu**, Xiaoying Wang, Yuzhou Hao, Xuejie Li, Jun Sun, Turab Lookman, Xiangdong Ding, Zhibin Gao*. **PINK: physical-informed machine learning for lattice thermal conductivity**. *Journal of Materials Informatics*, 2025, 5: 12. [DOI: 10.20517/jmi.2024.86](https://doi.org/10.20517/jmi.2024.86) | [arXiv:2503.17060](https://arxiv.org/abs/2503.17060) <span class="paper-tag">一作</span>',
               '**刘宇杰#**，王振宇#，雷航#，张国宇，咸家伟，高志斌*，孙军，宋海峰，丁向东*. **卷积神经网络辅助无机晶体弹性性质预测**. *物理学报 (Acta Physica Sinica)*, 2025, 74(12): 120702. [DOI: 10.7498/aps.74.20250127](https://doi.org/10.7498/aps.74.20250127) <span class="paper-tag">共一</span>'
             ]
@@ -82,10 +82,10 @@ window.homepageContent = {
             period: '2025.03 — 至今',
             title: '科研 AI Agent 智能体架构与自动化工作流 (Vibe Coding)',
             role: '课题负责人',
-            content: '聚焦多 Agent 协同体系、面向 Ag 基硫族化物低晶格热导率材料设计的本地优先科研智能体 **KappaPilot**、交小智平台及 Scimaster 科研智能体大赛获奖成果。',
-            method: '深度实践 Cursor → Augment Code → Trae/Qoder → Claude Code/Codex/Opencode → WorkBuddy → Pi → Multica/Orca/AionUI 工具链，构建任务看板驱动的端到端自动化科研流水线；其中 **KappaPilot** 结合 Tauri 桌面应用、OpenCode 运行时与带身份认证的浏览器网关（osd），集成自定义/本地模型、MCP 连接器（文献检索、OpenAlex、Materials Project、Zotero、Docling 等）及可编辑科研工作流，围绕最多四元素的 Ag 基硫族化合物体系（默认 300 K）串联文献与晶体调研、AI4Kappa 筛选、候选结构逆向生成、声子/稳定性模拟校验与实验方案起草。',
+            content: '将大语言模型智能体引入科研流程，覆盖文献调研、数据分析、材料设计与实验方案生成等环节。代表性系统 **KappaPilot** 延续上述 Ag 基硫族化物超低晶格热导率研究，面向该体系开展自动化材料设计。',
+            method: '基于 Cursor → Augment Code → Trae/Qoder → Claude Code/Codex/OpenCode → WorkBuddy → Pi → Multica/Orca/AionUI 工具链迭代开发，由单一 Agent 逐步过渡到任务看板驱动的多 Agent 协同。KappaPilot 采用 Tauri 桌面端 + OpenCode 智能体运行时 + 带身份认证的浏览器网关架构，通过 MCP 接入 OpenAlex、Materials Project、Zotero 等数据源，以可编辑工作流串联文献与晶体数据调研、AI4Kappa 热导率筛选（300 K）、候选结构逆向生成、声子与稳定性校验及实验方案起草，研究对象限定为不超过四元的 Ag 基硫族化合物。',
             results: [
-              '开源热导率研究 AI 智能体 **KappaPilot**：[Jack-Liu0227/KappaPilot](https://github.com/Jack-Liu0227/KappaPilot)（聚焦 Ag 基硫族化物低晶格热导率材料设计，提供三维晶体结构预览、跨对话任务看板与全流程证据留痕） <span class="paper-tag">开源智能体</span>',
+              '开源热导率研究智能体 **KappaPilot**：[Jack-Liu0227/KappaPilot](https://github.com/Jack-Liu0227/KappaPilot)（面向 Ag 基硫族化物低晶格热导率材料设计，支持三维晶体结构预览、跨对话任务看板与全流程证据留痕） <span class="paper-tag">开源智能体</span>',
               '“AI+教育”创新应用技能大赛（中国教育技术协会）全国**二等奖**：《启途智学——与AI共成长，启发新思维》（团队负责人，大学生AI创新创业组 · 大学生OPC创新创业 AI Agent，2026年11月）',
               '“AI+教育”创新应用技能大赛（中国教育技术协会）全国**二等奖**：《览籍智研——个人科研辅助 Agent》（团队成员，AI+教科研服务创新赛道，2026年11月）',
               '玻尔 + SciMaster 科研智能体开发大赛——ResearchMind 队（**优秀奖**，2026年1月）',
@@ -96,8 +96,8 @@ window.homepageContent = {
             period: '2021.01 — 2022.09',
             title: '碳基材料用于分相传输 Zn 空气电池正极',
             role: '课题负责人',
-            content: '碳基骨架及其性能调优化的工艺调控。',
-            method: '通过 3D 打印制备、冷干、碳化、电沉积等工艺调控电化学性能，实现了碳基双功能多孔骨架制备。',
+            content: '面向锌空气电池正极，设计具有分相传输通道的碳基双功能多孔骨架。',
+            method: '采用 3D 打印成型，结合冷冻干燥、碳化与电沉积工艺，调控骨架孔结构与电化学性能。',
             results: [
               '国家授权发明专利一项：《一种基于 3D 打印的锌空气电池复合正极的制备方法》（已授权）'
             ]
@@ -172,8 +172,8 @@ window.homepageContent = {
         title: 'About Me',
         paragraphs: [
           'I am a Ph.D. student (direct Ph.D. track) in the School of Materials Science and Engineering at Xi\'an Jiaotong University, supervised by **Prof. Turab Lookman** (Fellow of the American Physical Society, APS, former Senior Scientist at Los Alamos National Laboratory). I received my Bachelor\'s degree in New Energy Materials and Devices from Wuhan University of Technology (recommended for exemption from the National Entrance Exam to XJTU).',
-          'My core research focuses on **Machine Learning Model Prediction** and **Large Language Models (LLMs) for Materials Property Prediction and Inverse Design**, closely situated within the frontier of Materials Informatics. I integrate data-driven algorithms, high-throughput calculations, and foundation models to tackle critical property prediction, out-of-distribution (OOD) generalization, and autonomous inverse discovery of novel inorganic materials and alloys. I have published papers in premier journals including ***Advanced Science*** (first author), ***Advanced Materials***, and ***Applied Physics Letters***.',
-          'Outside academia, I am passionate about pioneering AI agent architectures and Vibe Coding workflows to build end-to-end scientific agents for workflow automation; related work received a National Second Prize at the CAET "AI + Education" Innovation Application Skills Competition. In my spare time, I enjoy basketball and music. I warmly welcome academic discussions and collaborations!'
+          'My research lies in **Materials Informatics**, focusing on making machine learning and large language models (LLMs) more accurate and more reliable in extrapolation for materials property prediction, and applying them to inverse materials design. My work follows three lines: (1) fast prediction models for lattice thermal conductivity and elastic properties, together with LLM-assisted design of ultralow-κ chalcogenides; (2) evaluating the out-of-distribution (OOD) generalization of LLMs in alloy mechanical property prediction, supported by an open-source alloy materials database; and (3) packaging these methods into scientific AI agents that automate the path from literature review and candidate screening to experimental planning. Results have appeared in ***Advanced Science*** (first author), ***Advanced Materials***, and ***Applied Physics Letters***.',
+          'Beyond research, I follow AI coding tools and Vibe Coding closely, and have evolved my own workflow from a single agent to Kanban-driven multi-agent collaboration; related agent work received a National Second Prize at the CAET "AI + Education" Innovation Application Skills Competition. In my spare time, I enjoy basketball and music. Academic discussions and collaborations are always welcome!'
         ]
       },
       education: {
@@ -203,21 +203,21 @@ window.homepageContent = {
             period: '2025.09 - Present',
             title: 'Large Language Models in Metal Materials: Property Prediction and Autonomous Design',
             role: 'Project Leader',
-            content: 'Utilizing foundation models to enhance metal material property prediction and autonomous design, alongside building matdb, an open-source bilingual alloy materials database and property prediction/inverse design platform covering aluminum alloys, HEAs, steels, and titanium alloys.',
-            method: 'Employing general-purpose LLMs to predict mechanical behavior, quantifying out-of-distribution (OOD) severity with Wasserstein distances, and discovering novel materials via data-driven foundation model workflows; additionally building matdb on a Docker Compose stack (Web, Backend API, PostgreSQL) with per-dataset access control, SHA-256 checksummed pinned downloads, empirical estimation, group-holdout baseline predictions, multi-target inverse design, and API key quota governance.',
+            content: 'Evaluating how well general-purpose LLMs predict alloy mechanical properties, with emphasis on their out-of-distribution (OOD) generalization to unfamiliar compositions, processing routes, and property ranges, and building matdb, an open-source alloy materials database that supports this research.',
+            method: 'Quantifying the shift of test data from the training distribution with Wasserstein distances to build an OOD benchmark for LLM-based alloy property prediction, and comparing failure modes under unfamiliar composition/processing versus unprecedented property values; developing matdb on a Docker Compose stack (Web frontend, Backend API, PostgreSQL) covering aluminum alloys, HEAs, steels, and titanium alloys, with per-dataset access control, SHA-256 checksummed pinned-version downloads, baseline model prediction, and multi-objective composition inverse design APIs.',
             results: [
               'Turab Lookman*, **Yujie Liu**, Zhibin Gao*. **Materials informatics: Emergence to autonomous discovery in the age of ai**. ***Advanced Materials***, 2026, 38(29): e2515941. [DOI: 10.1002/adma.202515941](https://doi.org/10.1002/adma.202515941) <span class="paper-tag">Second Author · Top Journal</span> <span class="paper-tag hot">Highly Cited</span>',
               '**Yujie Liu**, et al. **Quantifying Out-of-Distribution Data Severity with Wasserstein Distances: Benchmarking Large Language Models for Alloy Property Prediction** (*Under peer review*, 2026) <span class="paper-tag review">Under Review</span>',
               '**Yujie Liu**, et al. **Machine Learning for Materials Fails Differently on Unfamiliar Composition and Processing than on Unprecedented Properties** (*Under peer review*, 2026) <span class="paper-tag review">Under Review</span>',
-              'Open-source alloy materials database and prediction platform **matdb**: [Jack-Liu0227/AlloyDatabase](https://github.com/Jack-Liu0227/AlloyDatabase) (alloy query, checksummed dataset downloads, single-point prediction, and multi-objective inverse design) <span class="paper-tag">Open Source</span>'
+              'Open-source alloy materials database **matdb**: [Jack-Liu0227/AlloyDatabase](https://github.com/Jack-Liu0227/AlloyDatabase) (Al / HEA / steel / Ti alloy data query, checksummed downloads, property prediction, and multi-objective inverse design) <span class="paper-tag">Open Source</span>'
             ]
           },
           {
             period: '2023.09 - 2025.09',
             title: 'Materials Property Prediction and Inverse Design via Machine Learning and LLMs',
             role: 'Project Leader',
-            content: 'Rapid prediction of lattice thermal conductivity and elastic properties via machine learning models, and LLM-assisted inverse design of ultralow-κ chalcogenides.',
-            method: 'Crystal graph convolutional networks (GNN) and convolutional neural networks (CNN) for property modeling, combined with foundation models for crystal screening and autonomous inverse discovery.',
+            content: 'Building machine learning models for fast prediction of lattice thermal conductivity and elastic properties, and on this basis using LLMs to assist the inverse design of ultralow-κ chalcogenides.',
+            method: 'Proposing PINK, a physics-informed machine learning model for lattice thermal conductivity, and using convolutional neural networks (CNN) to predict elastic properties of inorganic crystals; combining crystal graph neural networks (GNN) as property screeners with LLM-generated candidate structures to inversely design ultralow-κ chalcogenides.',
             results: [
               '**Yujie Liu**, Congran Jia, Yuzhou Hao, Xuejie Li, Yang Wang, Artem R. Oganov, Jun Sun, Xiangdong Ding, Turab Lookman*, Zhibin Gao*. **LLM-Assisted Design of Ultralow-κ Chalcogenides**. ***Advanced Science***, 2026: e78175. [DOI: 10.1002/advs.78175](https://doi.org/10.1002/advs.78175) <span class="paper-tag">First Author · Top Journal</span>',
               '**Yujie Liu**, Xiaoying Wang, Yuzhou Hao, Xuejie Li, Jun Sun, Turab Lookman, Xiangdong Ding, Zhibin Gao*. **PINK: physical-informed machine learning for lattice thermal conductivity**. *Journal of Materials Informatics*, 2025, 5: 12. [DOI: 10.20517/jmi.2024.86](https://doi.org/10.20517/jmi.2024.86) | [arXiv:2503.17060](https://arxiv.org/abs/2503.17060) <span class="paper-tag">First Author</span>',
@@ -228,10 +228,10 @@ window.homepageContent = {
             period: '2025.03 - Present',
             title: 'Scientific AI Agents & Workflow Automation (Vibe Coding)',
             role: 'Project Leader',
-            content: 'Multi-agent collaborative pipelines, **KappaPilot**—a local-first scientific AI agent tailored for designing Ag-based chalcogenides with ultralow lattice thermal conductivity—alongside the Jiao-Xiao-Zhi platform assistant and award-winning Scimaster agent systems.',
-            method: 'Extensively leveraging Cursor → Augment Code → Trae/Qoder → Claude Code/Codex/Opencode → WorkBuddy → Pi → Multica/Orca/AionUI for end-to-end automated research Kanban pipelines; **KappaPilot** combines a Tauri desktop shell, OpenCode runtime, and authenticated browser gateway (osd) with custom/local models and MCP connectors (OpenAlex, Materials Project, Zotero, Docling, etc.) to connect literature/crystal review, AI4Kappa 300 K screening, inverse candidate generation, phonon/stability checks, and experimental proposals for Ag-based chalcogenides (up to four elements).',
+            content: 'Bringing LLM agents into the research workflow, covering literature review, data analysis, materials design, and experimental planning. The flagship system **KappaPilot** extends the Ag-based ultralow-κ chalcogenide research above into automated materials design for this family.',
+            method: 'Iterating across the Cursor → Augment Code → Trae/Qoder → Claude Code/Codex/OpenCode → WorkBuddy → Pi → Multica/Orca/AionUI toolchain, moving from single-agent use to Kanban-driven multi-agent collaboration. KappaPilot combines a Tauri desktop shell, the OpenCode agent runtime, and an authenticated browser gateway; it connects to OpenAlex, Materials Project, Zotero, and other sources via MCP, and links literature and crystal-data review, AI4Kappa thermal conductivity screening (300 K), inverse candidate generation, phonon and stability checks, and experimental proposals through editable workflows, scoped to Ag-based chalcogenides with at most four elements.',
             results: [
-              'Open-source thermal conductivity AI agent **KappaPilot**: [Jack-Liu0227/KappaPilot](https://github.com/Jack-Liu0227/KappaPilot) (focused on designing low-lattice-thermal-conductivity Ag-based chalcogenides with 3D crystal preview, cross-conversation tasks board, and traceable scientific evidence) <span class="paper-tag">Open-Source Agent</span>',
+              'Open-source thermal conductivity research agent **KappaPilot**: [Jack-Liu0227/KappaPilot](https://github.com/Jack-Liu0227/KappaPilot) (designing low-lattice-thermal-conductivity Ag-based chalcogenides, with 3D crystal preview, a cross-conversation tasks board, and traceable evidence) <span class="paper-tag">Open-Source Agent</span>',
               'National **Second Prize**, "AI + Education" Innovation Application Skills Competition (CAET): "Qitu Zhixue: Growing with AI, Inspiring New Thinking" (Team Leader, University OPC AI Agent Track, Nov. 2026)',
               'National **Second Prize**, "AI + Education" Innovation Application Skills Competition (CAET): "Lanjing Zhiyan: Personal Research Assistant Agent" (Team Member, AI + Education & Research Service Track, Nov. 2026)',
               'Bohr + SciMaster Scientific AI Agent Development Contest — ResearchMind Team (**Excellence Award**, Jan. 2026)',
@@ -242,8 +242,8 @@ window.homepageContent = {
             period: '2021.01 - 2022.09',
             title: 'Carbon-Based Scaffolds for Phase-Separated Transport in Zinc-Air Battery Cathodes',
             role: 'Project Leader',
-            content: 'Microstructural and electrochemical tuning of carbon-based porous matrices.',
-            method: '3D printing, freeze drying, carbonization, and electrodeposition to tailor dual-functional porous frameworks for zinc-air battery cathodes.',
+            content: 'Designing dual-functional carbon-based porous scaffolds with phase-separated transport channels for zinc-air battery cathodes.',
+            method: 'Fabricating scaffolds by 3D printing, then tuning pore structure and electrochemical performance through freeze drying, carbonization, and electrodeposition.',
             results: [
               'Authorized National Invention Patent: A method for preparing 3D-printed composite cathode for zinc-air batteries (Granted)'
             ]
