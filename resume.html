@@ -8,9 +8,9 @@
     <title>求职简历 (单页 PPTX 预览与编辑) | 刘宇杰</title>
     <link rel="icon" href="assets/favicons/favicon.ico" sizes="16x16 32x32 48x48">
     <link rel="icon" type="image/png" href="assets/favicons/favicon-32.png" sizes="32x32">
-    <link rel="stylesheet" href="styles.css?v=20261214g">
+    <link rel="stylesheet" href="styles.css?v=20261214h">
     <script defer src="https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js"></script>
-    <script defer src="resume.js?v=20261214g"></script>
+    <script defer src="resume.js?v=20261214h"></script>
   </head>
   <body class="resume-body">
     <header class="resume-toolbar" id="resume-toolbar">
@@ -37,7 +37,7 @@
         </div>
 
         <div class="rs-meta">
-          <p data-key="meta1">政治面貌：中共党员　　英语：CET-6　　研究方向：材料信息学 / AI Agent / 计算材料</p>
+          <p data-key="meta1">政治面貌：中共党员　　英语：CET-6　　研究方向：材料信息学 / 计算材料 / AI Agent</p>
           <p data-key="meta2">电话：176-7117-1543　　邮箱：liu_yujie@stu.xjtu.edu.cn</p>
           <p class="rs-meta-muted" data-key="meta3">GitHub：github.com/Jack-Liu0227　　个人主页：jack-liu0227.github.io</p>
         </div>
@@ -67,7 +67,7 @@
         </div>
 
         <div class="rs-section">
-          <h2 class="rs-sec-title" data-key="s1_proj_title">核心科研与工程项目</h2>
+          <h2 class="rs-sec-title" data-key="s1_proj_title">核心科研项目</h2>
           <div class="rs-timeline">
             <article class="rs-tl-item">
               <div class="rs-tl-head">
@@ -75,8 +75,8 @@
                 <span class="rs-tl-period" data-key="p1_period">2025.09 — 至今</span>
               </div>
               <ul class="rs-bullets">
-                <li><strong>内容与方法：</strong><span data-key="p1_focus">评估通用 LLM 预测合金力学性能的分布外（OOD）泛化表现，以 Wasserstein 距离量化分布偏移并对比陌生成分/工艺与未知性能区间两类失效模式；基于 Web + 后端 + PostgreSQL (Docker Compose) 开发 matdb，收录 Al/HEA/钢/钛合金，支持授权访问、SHA-256 校验下载、基线预测与多目标逆向设计。</span></li>
-                <li><strong>工作成果：</strong><span data-key="p1_result">Adv. Mater. 2026 (二作·顶刊·高被引)；两篇合金 OOD 论文在审 [6][7]；开源金属材料数据库 matdb (github.com/Jack-Liu0227/AlloyDatabase)。</span></li>
+                <li><strong>内容与方法：</strong><span data-key="p1_focus">评估通用大语言模型预测合金力学性能的分布外（OOD）泛化能力，以 Wasserstein 距离量化分布偏移并对比陌生成分/工艺与未知性能区间两类失效模式；构建开源金属材料数据库 matdb，收录铝合金、高熵合金、钢与钛合金数据，提供基线预测与多目标成分逆向设计。</span></li>
+                <li><strong>工作成果：</strong><span data-key="p1_result">代表作 [2]（高被引）、在审 [6][7]；开源金属材料数据库 matdb (github.com/Jack-Liu0227/AlloyDatabase)。</span></li>
               </ul>
             </article>
 
@@ -86,19 +86,19 @@
                 <span class="rs-tl-period" data-key="p2_period">2023.09 — 2025.09</span>
               </div>
               <ul class="rs-bullets">
-                <li><strong>内容与方法：</strong><span data-key="p2_focus">采用物理信息机器学习（PINK）预测晶格热导率，利用 CNN 预测无机晶体弹性性质；结合晶体 GNN 性质预测模型与大语言模型，完成超低晶格热导率硫族化物的筛选与逆向设计。</span></li>
-                <li><strong>工作成果：</strong><span data-key="p2_result">Adv. Sci. 2026 (一作·顶刊)；J. Mater. Inf. 2025 (一作)；物理学报 2025 (共一)。</span></li>
+                <li><strong>内容与方法：</strong><span data-key="p2_focus">采用物理信息机器学习（PINK）预测晶格热导率，利用卷积神经网络（CNN）预测无机晶体弹性性质；结合晶体图神经网络（GNN）预测模型与大语言模型，完成超低晶格热导率硫族化物的筛选与逆向设计。</span></li>
+                <li><strong>工作成果：</strong><span data-key="p2_result">成果见代表作 [1]、[4]、[5]。</span></li>
               </ul>
             </article>
 
             <article class="rs-tl-item">
               <div class="rs-tl-head">
-                <h3 data-key="p3_title">科研 AI Agent 智能体架构与自动化工作流（Vibe Coding · 含 KappaPilot）</h3>
+                <h3 data-key="p3_title">科研 AI Agent 智能体架构与自动化工作流（含开源项目 KappaPilot）</h3>
                 <span class="rs-tl-period" data-key="p3_period">2025.03 — 至今</span>
               </div>
               <ul class="rs-bullets">
-                <li><strong>内容与方法：</strong><span data-key="p3_focus">迭代多 Agent 任务看板协同工作流（Cursor→Claude Code/Codex/OpenCode→Multica/Orca）；KappaPilot 采用 Tauri + OpenCode + 浏览器网关 + MCP（OpenAlex/MP/Zotero），面向 ≤4 元 Ag 基硫族化物串联文献调研、300 K AI4Kappa 筛选、逆向生成、稳定性校验与实验方案起草。</span></li>
-                <li><strong>工作成果：</strong><span data-key="p3_result">开源智能体 KappaPilot (github.com/Jack-Liu0227/KappaPilot)；2026.11 CAET“AI+教育”全国二等奖×2（《启途智学》负责人、《览籍智研》成员）；2026.01 玻尔+SciMaster 优秀奖（ResearchMind）；2025.07 西交“火山杯”三等奖（《深度调研助手》）。</span></li>
+                <li><strong>内容与方法：</strong><span data-key="p3_focus">构建面向材料科研的多智能体协同工作流；开发热导率研究智能体 KappaPilot（MCP 接入文献与晶体数据库），面向 Ag 基硫族化物自动化完成文献调研、热导率筛选、候选结构逆向生成、声子与稳定性校验及实验方案起草。</span></li>
+                <li><strong>工作成果：</strong><span data-key="p3_result">开源热导率研究智能体 KappaPilot (github.com/Jack-Liu0227/KappaPilot)；支撑获国家及校级 AI 竞赛奖 4 项（详见荣誉奖励）。</span></li>
               </ul>
             </article>
 
@@ -108,7 +108,7 @@
                 <span class="rs-tl-period" data-key="p4_period">2021.01 — 2022.09</span>
               </div>
               <ul class="rs-bullets">
-                <li><strong>内容与方法：</strong><span data-key="p4_focus">面向分相传输锌空气电池正极，采用 3D 打印结合冷冻干燥、碳化与电沉积工艺调控碳基双功能多孔骨架孔结构与电化学性能。</span></li>
+                <li><strong>内容与方法：</strong><span data-key="p4_focus">面向分相传输锌空气电池正极，通过 3D 打印及孔结构调控工艺制备碳基双功能多孔骨架并优化电化学性能。</span></li>
                 <li><strong>工作成果：</strong><span data-key="p4_result">国家授权发明专利《一种基于 3D 打印的锌空气电池复合正极的制备方法》（已授权，第二发明人）。</span></li>
               </ul>
             </article>
@@ -118,8 +118,8 @@
         <div class="rs-section">
           <h2 class="rs-sec-title" data-key="s1_pub_title">代表性学术论文</h2>
           <ol class="rs-pub-list">
-            <li data-key="pub1">[1] Y. Liu, C. Jia, Y. Hao, ..., T. Lookman*, Z. Gao*. LLM-Assisted Design of Ultralow-κ Chalcogenides. Adv. Sci., 2026: e78175. [一作·顶刊]</li>
-            <li data-key="pub2">[2] T. Lookman*, Y. Liu, Z. Gao*. Materials Informatics: Emergence to Autonomous Discovery in the Age of AI. Adv. Mater., 2026, 38(29): e2515941. [二作·顶刊·高被引]</li>
+            <li data-key="pub1">[1] Y. Liu, C. Jia, Y. Hao, ..., T. Lookman*, Z. Gao*. LLM-Assisted Design of Ultralow-κ Chalcogenides. Adv. Sci., 2026: e78175. [一作]</li>
+            <li data-key="pub2">[2] T. Lookman*, Y. Liu, Z. Gao*. Materials Informatics: Emergence to Autonomous Discovery in the Age of AI. Adv. Mater., 2026, 38(29): e2515941. [二作·高被引]</li>
             <li data-key="pub3">[3] Y. Hao, Y. Liu, ..., Z. Gao*. LLM-driven discovery for carbon allotropes with bond-network entropy. Appl. Phys. Lett., 2026, 128(10): 102103. [二作]</li>
             <li data-key="pub4">[4] Y. Liu, X. Wang, Y. Hao, ..., Z. Gao*. PINK: physical-informed machine learning for lattice thermal conductivity. J. Mater. Inf., 2025, 5: 12. [一作]</li>
             <li data-key="pub5">[5] 刘宇杰#, 王振宇#, 雷航#, ..., 高志斌*, 丁向东*. 卷积神经网络辅助无机晶体弹性性质预测. 物理学报, 2025, 74(12): 120702. [共一]</li>
@@ -129,13 +129,13 @@
         </div>
 
         <div class="rs-section">
-          <h2 class="rs-sec-title" data-key="s1_awd_title">荣誉奖励与技能资质</h2>
+          <h2 class="rs-sec-title" data-key="s1_awd_title">荣誉奖励与核心技能</h2>
           <ul class="rs-plain-bullets">
-            <li data-key="awd1">2026.11 中国教育技术协会“AI+教育”创新应用技能大赛 全国二等奖（《启途智学》团队负责人；《览籍智研》团队成员）</li>
-            <li data-key="awd2">2026.01 玻尔 + SciMaster 科研智能体开发大赛 优秀奖（ResearchMind 队）；2025.07 西交“火山杯”AI 创新大赛 三等奖（《深度调研助手》）</li>
-            <li data-key="awd3">2024.12 中国移动创客马拉松（AI+行业应用）三等奖（《智热未来》）；2022 国家授权发明专利（第二发明人，已授权）</li>
+            <li data-key="awd1">2026.11  中国教育技术协会“AI+教育”创新应用技能大赛 全国二等奖（《启途智学》团队负责人；《览籍智研》团队成员）</li>
+            <li data-key="awd2">2026.01  玻尔 + SciMaster 科研智能体开发大赛 优秀奖（ResearchMind 队）；2025.07 西交“火山杯”AI 创新大赛 三等奖（《深度调研助手》）</li>
+            <li data-key="awd3">2024.12  中国移动创客马拉松（AI+行业应用）三等奖（《智热未来——AI驱动的热界面材料创新》）</li>
             <li data-key="awd4">2023—2024 西安交通大学校级一等学业奖学金；2019—2021 国家励志奖学金（连续两届）、武汉理工大学校优秀学生干部</li>
-            <li data-key="awd5">技能栈：Python (PyTorch/pymatgen/FastAPI)、TypeScript/React、Rust (Tauri)、Docker/PostgreSQL、AI Agent &amp; MCP 开发</li>
+            <li data-key="awd5">核心技能：Python（PyTorch / pymatgen / FastAPI）、机器学习与图网络（GNN / CNN）、大语言模型与 AI Agent（MCP）、计算材料与材料数据库（PostgreSQL）</li>
           </ul>
         </div>
 
@@ -164,10 +164,9 @@
         </div>
 
         <div class="rs-section">
-          <h2 class="rs-sec-title" data-key="s1_hobby_title">兴趣爱好与自我评价</h2>
+          <h2 class="rs-sec-title" data-key="s1_hobby_title">兴趣爱好</h2>
           <ul class="rs-plain-bullets">
-            <li data-key="hob1">科研之外长期实践 AI 编程工具与 Vibe Coding 开发工作流，致力于以多 Agent 协同架构提升科研与工程效率。</li>
-            <li data-key="hob2">热爱运动（篮球）与音乐，具备良好的团队协作、跨学科沟通与抗压能力。</li>
+            <li data-key="hob1">长期关注 AI 前沿工具与科研自动化探索；热爱运动（篮球）与音乐，保持高效科研与积极生活状态。</li>
           </ul>
         </div>
       </section>

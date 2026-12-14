@@ -29,13 +29,12 @@ window.homepageContent = {
           '我的研究方向为**材料信息学（Materials Informatics）**，关注如何提高机器学习与大语言模型（LLMs）在材料性能预测中的准确性与外推能力，并将其用于新材料的逆向设计。目前的工作沿三条主线展开：一是建立晶格热导率与弹性性质的快速预测模型，并以大语言模型辅助设计超低晶格热导率硫族化物；二是评估大语言模型在合金力学性能预测中的分布外（OOD）泛化能力，同时建设开源金属材料数据库作为数据基础；三是将上述方法封装为科研智能体，使文献调研、候选筛选到实验方案起草的流程自动化。相关成果发表于 ***Advanced Science***（第一作者）、***Advanced Materials***、***Applied Physics Letters*** 等期刊。',
           '科研之外，我长期关注 AI 编程工具与 Vibe Coding 开发方式，个人工作流从单一 Agent 逐步迭代到多 Agent 任务看板协同，相关智能体作品获中国教育技术协会“AI+教育”创新应用技能大赛全国二等奖。平时喜欢打篮球、听音乐。欢迎各位学术同仁与朋友交流合作！'
         ],
-        skillsTitle: '核心技术栈：',
+        skillsTitle: '核心技能：',
         skills: [
           'Python（PyTorch / pymatgen / FastAPI）',
-          'TypeScript / React',
-          'Rust（Tauri）',
-          'Docker / PostgreSQL',
-          'AI Agent & MCP 开发'
+          '机器学习与图网络（GNN / CNN）',
+          '大语言模型与 AI Agent（MCP）',
+          '计算材料与材料数据库（PostgreSQL）'
         ]
       },
       education: {
@@ -66,12 +65,12 @@ window.homepageContent = {
             title: '大语言模型在金属材料中的性能预测与设计（含开源数据库 matdb）',
             role: '课题负责人',
             content: '评估通用大语言模型对合金力学性能的预测能力，重点刻画其面对陌生成分、工艺与性能区间时的分布外（OOD）泛化表现，并建设支撑该研究的开源金属材料数据库 matdb。',
-            method: '以 Wasserstein 距离量化测试数据相对训练分布的偏移程度，构建大语言模型合金性能预测的 OOD 基准，并对比“陌生成分/工艺”与“前所未有的性能值”两类外推场景下的失效模式；基于 Web 前端 + 后端服务 + PostgreSQL（Docker Compose）开发 matdb，收录铝合金、高熵合金（HEA）、钢与钛合金数据，提供按数据集授权访问、SHA-256 校验的固定版本下载、基线模型预测与多目标成分逆向设计接口。',
+            method: '以 Wasserstein 距离量化测试数据相对训练分布的偏移程度，构建大语言模型合金性能预测的 OOD 基准，并对比“陌生成分/工艺”与“前所未有的性能值”两类外推场景下的失效模式；开发开源金属材料数据库 matdb，收录铝合金、高熵合金（HEA）、钢与钛合金数据，提供数据集检索与固定版本下载、基线模型预测与多目标成分逆向设计接口。',
             results: [
-              'Turab Lookman*, **Yujie Liu**, Zhibin Gao*. **Materials informatics: Emergence to autonomous discovery in the age of ai**. ***Advanced Materials***, 2026, 38(29): e2515941. [DOI: 10.1002/adma.202515941](https://doi.org/10.1002/adma.202515941) <span class="paper-tag">二作 · 顶刊</span> <span class="paper-tag hot">高被引</span>',
+              'Turab Lookman*, **Yujie Liu**, Zhibin Gao*. **Materials informatics: Emergence to autonomous discovery in the age of ai**. ***Advanced Materials***, 2026, 38(29): e2515941. [DOI: 10.1002/adma.202515941](https://doi.org/10.1002/adma.202515941) <span class="paper-tag">二作</span> <span class="paper-tag hot">高被引</span>',
               '**Yujie Liu**, et al. **Quantifying Out-of-Distribution Data Severity with Wasserstein Distances: Benchmarking Large Language Models for Alloy Property Prediction** (*Under peer review*, 2026) <span class="paper-tag review">审稿中</span>',
               '**Yujie Liu**, et al. **Machine Learning for Materials Fails Differently on Unfamiliar Composition and Processing than on Unprecedented Properties** (*Under peer review*, 2026) <span class="paper-tag review">审稿中</span>',
-              '开源金属材料数据库 **matdb**：[Jack-Liu0227/AlloyDatabase](https://github.com/Jack-Liu0227/AlloyDatabase)（铝合金 / HEA / 钢 / 钛合金数据检索、校验下载、性能预测与多目标逆向设计） <span class="paper-tag">开源平台</span>'
+              '开源金属材料数据库 **matdb**：[Jack-Liu0227/AlloyDatabase](https://github.com/Jack-Liu0227/AlloyDatabase)（铝合金 / HEA / 钢 / 钛合金数据检索、性能预测与多目标逆向设计） <span class="paper-tag">开源平台</span>'
             ]
           },
           {
@@ -81,17 +80,17 @@ window.homepageContent = {
             content: '建立晶格热导率与弹性性质的机器学习快速预测模型，并在此基础上以大语言模型辅助逆向设计超低晶格热导率硫族化物。',
             method: '采用物理信息机器学习（PINK）预测晶格热导率，利用卷积神经网络（CNN）预测无机晶体弹性性质；结合晶体图神经网络（GNN）性质预测模型与大语言模型，完成超低晶格热导率硫族化物的筛选与逆向设计。',
             results: [
-              '**Yujie Liu**, Congran Jia, Yuzhou Hao, Xuejie Li, Yang Wang, Artem R. Oganov, Jun Sun, Xiangdong Ding, Turab Lookman*, Zhibin Gao*. **LLM-Assisted Design of Ultralow-κ Chalcogenides**. ***Advanced Science***, 2026: e78175. [DOI: 10.1002/advs.78175](https://doi.org/10.1002/advs.78175) <span class="paper-tag">一作 · 顶刊</span>',
+              '**Yujie Liu**, Congran Jia, Yuzhou Hao, Xuejie Li, Yang Wang, Artem R. Oganov, Jun Sun, Xiangdong Ding, Turab Lookman*, Zhibin Gao*. **LLM-Assisted Design of Ultralow-κ Chalcogenides**. ***Advanced Science***, 2026: e78175. [DOI: 10.1002/advs.78175](https://doi.org/10.1002/advs.78175) <span class="paper-tag">一作</span>',
               '**Yujie Liu**, Xiaoying Wang, Yuzhou Hao, Xuejie Li, Jun Sun, Turab Lookman, Xiangdong Ding, Zhibin Gao*. **PINK: physical-informed machine learning for lattice thermal conductivity**. *Journal of Materials Informatics*, 2025, 5: 12. [DOI: 10.20517/jmi.2024.86](https://doi.org/10.20517/jmi.2024.86) | [arXiv:2503.17060](https://arxiv.org/abs/2503.17060) <span class="paper-tag">一作</span>',
               '**刘宇杰#**，王振宇#，雷航#，张国宇，咸家伟，高志斌*，孙军，宋海峰，丁向东*. **卷积神经网络辅助无机晶体弹性性质预测**. *物理学报 (Acta Physica Sinica)*, 2025, 74(12): 120702. [DOI: 10.7498/aps.74.20250127](https://doi.org/10.7498/aps.74.20250127) <span class="paper-tag">共一</span>'
             ]
           },
           {
             period: '2025.03 — 至今',
-            title: '科研 AI Agent 智能体架构与自动化工作流（Vibe Coding · 含 KappaPilot）',
+            title: '科研 AI Agent 智能体架构与自动化工作流（含开源项目 KappaPilot）',
             role: '课题负责人',
-            content: '将大语言模型智能体引入科研流程，覆盖文献调研、数据分析、材料设计与实验方案生成等环节。代表性系统 **KappaPilot** 延续上述 Ag 基硫族化物超低晶格热导率研究，面向该体系开展自动化材料设计。',
-            method: '基于 Cursor → Augment Code → Trae/Qoder → Claude Code/Codex/OpenCode → WorkBuddy → Pi → Multica/Orca/AionUI 工具链迭代开发，由单一 Agent 逐步过渡到任务看板驱动的多 Agent 协同。KappaPilot 采用 Tauri 桌面端 + OpenCode 智能体运行时 + 带身份认证的浏览器网关架构，通过 MCP 接入 OpenAlex、Materials Project、Zotero 等数据源，以可编辑工作流串联文献与晶体数据调研、AI4Kappa 热导率筛选（300 K）、候选结构逆向生成、声子与稳定性校验及实验方案起草，研究对象限定为不超过四元的 Ag 基硫族化合物。',
+            content: '将大语言模型智能体引入材料科研流程，覆盖文献调研、数据分析、材料设计与实验方案生成等环节。代表性系统 **KappaPilot** 延续上述 Ag 基硫族化物超低晶格热导率研究，面向该体系开展自动化材料设计。',
+            method: '构建任务看板驱动的多 Agent 协同科研工作流；开发热导率研究智能体 KappaPilot，通过 MCP 接入 OpenAlex、Materials Project、Zotero 等数据源，串联文献与晶体数据调研、热导率筛选、候选结构逆向生成、声子与稳定性校验及实验方案起草。',
             results: [
               '开源热导率研究智能体 **KappaPilot**：[Jack-Liu0227/KappaPilot](https://github.com/Jack-Liu0227/KappaPilot)（面向 Ag 基硫族化物低晶格热导率材料设计，支持三维晶体结构预览、跨对话任务看板与全流程证据留痕） <span class="paper-tag">开源智能体</span>',
               '“AI+教育”创新应用技能大赛（中国教育技术协会）全国**二等奖**：《启途智学——与AI共成长，启发新思维》（团队负责人，大学生AI创新创业组 · 大学生OPC创新创业 AI Agent，2026年11月）',
@@ -118,8 +117,8 @@ window.homepageContent = {
         scholarLinkText: '查看 Google Scholar 完整论文列表 ↗',
         scholarUrl: 'https://scholar.google.com/citations?hl=en&user=jOu_s-sAAAAJ',
         items: [
-          '[1] **Yujie Liu**, Congran Jia, Yuzhou Hao, Xuejie Li, Yang Wang, Artem R. Oganov, Jun Sun, Xiangdong Ding, Turab Lookman*, Zhibin Gao*. **LLM-Assisted Design of Ultralow-κ Chalcogenides**. ***Advanced Science***, 2026: e78175. [DOI: 10.1002/advs.78175](https://doi.org/10.1002/advs.78175) <span class="paper-tag">一作 · 顶刊</span>',
-          '[2] Turab Lookman*, **Yujie Liu**, Zhibin Gao*. **Materials Informatics: Emergence to Autonomous Discovery in the Age of AI**. ***Advanced Materials***, 2026, 38(29): e2515941. [DOI: 10.1002/adma.202515941](https://doi.org/10.1002/adma.202515941) <span class="paper-tag">二作 · 顶刊</span> <span class="paper-tag hot">高被引</span>',
+          '[1] **Yujie Liu**, Congran Jia, Yuzhou Hao, Xuejie Li, Yang Wang, Artem R. Oganov, Jun Sun, Xiangdong Ding, Turab Lookman*, Zhibin Gao*. **LLM-Assisted Design of Ultralow-κ Chalcogenides**. ***Advanced Science***, 2026: e78175. [DOI: 10.1002/advs.78175](https://doi.org/10.1002/advs.78175) <span class="paper-tag">一作</span>',
+          '[2] Turab Lookman*, **Yujie Liu**, Zhibin Gao*. **Materials Informatics: Emergence to Autonomous Discovery in the Age of AI**. ***Advanced Materials***, 2026, 38(29): e2515941. [DOI: 10.1002/adma.202515941](https://doi.org/10.1002/adma.202515941) <span class="paper-tag">二作</span> <span class="paper-tag hot">高被引</span>',
           '[3] Yuzhou Hao, **Yujie Liu**, Xuejie Li, Turab Lookman, Xiangdong Ding, Jun Sun, Zhibin Gao*. **LLM-driven discovery for carbon allotropes with bond-network entropy**. ***Applied Physics Letters***, 2026, 128(10): 102103. [DOI: 10.1063/5.0314279](https://doi.org/10.1063/5.0314279) <span class="paper-tag">二作</span>',
           '[4] **Yujie Liu**, Xiaoying Wang, Yuzhou Hao, Xuejie Li, Jun Sun, Turab Lookman, Xiangdong Ding, Zhibin Gao*. **PINK: physical-informed machine learning for lattice thermal conductivity**. *Journal of Materials Informatics*, 2025, 5: 12. [DOI: 10.20517/jmi.2024.86](https://doi.org/10.20517/jmi.2024.86) | [arXiv:2503.17060](https://arxiv.org/abs/2503.17060) <span class="paper-tag">一作</span>',
           '[5] **刘宇杰#**，王振宇#，雷航#，张国宇，咸家伟，高志斌*，孙军，宋海峰，丁向东*. **卷积神经网络辅助无机晶体弹性性质预测**. *物理学报 (Acta Physica Sinica)*, 2025, 74(12): 120702. [DOI: 10.7498/aps.74.20250127](https://doi.org/10.7498/aps.74.20250127) <span class="paper-tag">共一</span>',
@@ -205,13 +204,12 @@ window.homepageContent = {
           'My research lies in **Materials Informatics**, focusing on making machine learning and large language models (LLMs) more accurate and more reliable in extrapolation for materials property prediction, and applying them to inverse materials design. My work follows three lines: (1) fast prediction models for lattice thermal conductivity and elastic properties, together with LLM-assisted design of ultralow-κ chalcogenides; (2) evaluating the out-of-distribution (OOD) generalization of LLMs in alloy mechanical property prediction, supported by an open-source alloy materials database; and (3) packaging these methods into scientific AI agents that automate the path from literature review and candidate screening to experimental planning. Results have appeared in ***Advanced Science*** (first author), ***Advanced Materials***, and ***Applied Physics Letters***.',
           'Beyond research, I follow AI coding tools and Vibe Coding closely, and have evolved my own workflow from a single agent to Kanban-driven multi-agent collaboration; related agent work received a National Second Prize at the CAET "AI + Education" Innovation Application Skills Competition. In my spare time, I enjoy basketball and music. Academic discussions and collaborations are always welcome!'
         ],
-        skillsTitle: 'Technical Stack:',
+        skillsTitle: 'Core Skills:',
         skills: [
           'Python (PyTorch / pymatgen / FastAPI)',
-          'TypeScript / React',
-          'Rust (Tauri)',
-          'Docker / PostgreSQL',
-          'AI Agent & MCP Development'
+          'ML & Graph Networks (GNN / CNN)',
+          'LLMs & AI Agents (MCP)',
+          'Computational Materials & Databases (PostgreSQL)'
         ]
       },
       education: {
@@ -242,12 +240,12 @@ window.homepageContent = {
             title: 'Large Language Models in Metal Materials: Property Prediction and Autonomous Design (incl. matdb)',
             role: 'Project Leader',
             content: 'Evaluating how well general-purpose LLMs predict alloy mechanical properties, with emphasis on their out-of-distribution (OOD) generalization to unfamiliar compositions, processing routes, and property ranges, and building matdb, an open-source alloy materials database that supports this research.',
-            method: 'Quantifying the shift of test data from the training distribution with Wasserstein distances to build an OOD benchmark for LLM-based alloy property prediction, and comparing failure modes under unfamiliar composition/processing versus unprecedented property values; developing matdb on a Docker Compose stack (Web frontend, Backend API, PostgreSQL) covering aluminum alloys, HEAs, steels, and titanium alloys, with per-dataset access control, SHA-256 checksummed pinned-version downloads, baseline model prediction, and multi-objective composition inverse design APIs.',
+            method: 'Quantifying the shift of test data from the training distribution with Wasserstein distances to build an OOD benchmark for LLM-based alloy property prediction, and comparing failure modes under unfamiliar composition/processing versus unprecedented property values; developing matdb (covering aluminum alloys, HEAs, steels, and titanium alloys) with dataset search, pinned-version downloads, baseline model prediction, and multi-objective composition inverse design.',
             results: [
-              'Turab Lookman*, **Yujie Liu**, Zhibin Gao*. **Materials informatics: Emergence to autonomous discovery in the age of ai**. ***Advanced Materials***, 2026, 38(29): e2515941. [DOI: 10.1002/adma.202515941](https://doi.org/10.1002/adma.202515941) <span class="paper-tag">Second Author · Top Journal</span> <span class="paper-tag hot">Highly Cited</span>',
+              'Turab Lookman*, **Yujie Liu**, Zhibin Gao*. **Materials informatics: Emergence to autonomous discovery in the age of ai**. ***Advanced Materials***, 2026, 38(29): e2515941. [DOI: 10.1002/adma.202515941](https://doi.org/10.1002/adma.202515941) <span class="paper-tag">Second Author</span> <span class="paper-tag hot">Highly Cited</span>',
               '**Yujie Liu**, et al. **Quantifying Out-of-Distribution Data Severity with Wasserstein Distances: Benchmarking Large Language Models for Alloy Property Prediction** (*Under peer review*, 2026) <span class="paper-tag review">Under Review</span>',
               '**Yujie Liu**, et al. **Machine Learning for Materials Fails Differently on Unfamiliar Composition and Processing than on Unprecedented Properties** (*Under peer review*, 2026) <span class="paper-tag review">Under Review</span>',
-              'Open-source alloy materials database **matdb**: [Jack-Liu0227/AlloyDatabase](https://github.com/Jack-Liu0227/AlloyDatabase) (Al / HEA / steel / Ti alloy data query, checksummed downloads, property prediction, and multi-objective inverse design) <span class="paper-tag">Open Source</span>'
+              'Open-source alloy materials database **matdb**: [Jack-Liu0227/AlloyDatabase](https://github.com/Jack-Liu0227/AlloyDatabase) (Al / HEA / steel / Ti alloy data query, property prediction, and multi-objective inverse design) <span class="paper-tag">Open Source</span>'
             ]
           },
           {
@@ -257,17 +255,17 @@ window.homepageContent = {
             content: 'Building machine learning models for fast prediction of lattice thermal conductivity and elastic properties, and on this basis using LLMs to assist the inverse design of ultralow-κ chalcogenides.',
             method: 'Applying physics-informed machine learning (PINK) to predict lattice thermal conductivity and convolutional neural networks (CNN) to predict elastic properties of inorganic crystals; combining crystal graph neural network (GNN) property models with LLMs for the screening and inverse design of ultralow-κ chalcogenides.',
             results: [
-              '**Yujie Liu**, Congran Jia, Yuzhou Hao, Xuejie Li, Yang Wang, Artem R. Oganov, Jun Sun, Xiangdong Ding, Turab Lookman*, Zhibin Gao*. **LLM-Assisted Design of Ultralow-κ Chalcogenides**. ***Advanced Science***, 2026: e78175. [DOI: 10.1002/advs.78175](https://doi.org/10.1002/advs.78175) <span class="paper-tag">First Author · Top Journal</span>',
+              '**Yujie Liu**, Congran Jia, Yuzhou Hao, Xuejie Li, Yang Wang, Artem R. Oganov, Jun Sun, Xiangdong Ding, Turab Lookman*, Zhibin Gao*. **LLM-Assisted Design of Ultralow-κ Chalcogenides**. ***Advanced Science***, 2026: e78175. [DOI: 10.1002/advs.78175](https://doi.org/10.1002/advs.78175) <span class="paper-tag">First Author</span>',
               '**Yujie Liu**, Xiaoying Wang, Yuzhou Hao, Xuejie Li, Jun Sun, Turab Lookman, Xiangdong Ding, Zhibin Gao*. **PINK: physical-informed machine learning for lattice thermal conductivity**. *Journal of Materials Informatics*, 2025, 5: 12. [DOI: 10.20517/jmi.2024.86](https://doi.org/10.20517/jmi.2024.86) | [arXiv:2503.17060](https://arxiv.org/abs/2503.17060) <span class="paper-tag">First Author</span>',
               '**Yujie Liu#**, Zhenyu Wang#, Hang Lei#, Guoyu Zhang, Jiawei Xian, Zhibin Gao*, Jun Sun, Haifeng Song, Xiangdong Ding*. **Convolutional neural network-assisted prediction of elastic properties of inorganic crystals** (卷积神经网络辅助无机晶体弹性性质预测). *Acta Phys. Sin.*, 2025, 74(12): 120702. [DOI: 10.7498/aps.74.20250127](https://doi.org/10.7498/aps.74.20250127) <span class="paper-tag">Co-first Author</span>'
             ]
           },
           {
             period: '2025.03 - Present',
-            title: 'Scientific AI Agents & Workflow Automation (Vibe Coding · incl. KappaPilot)',
+            title: 'Scientific AI Agents & Workflow Automation (incl. KappaPilot)',
             role: 'Project Leader',
-            content: 'Bringing LLM agents into the research workflow, covering literature review, data analysis, materials design, and experimental planning. The flagship system **KappaPilot** extends the Ag-based ultralow-κ chalcogenide research above into automated materials design for this family.',
-            method: 'Iterating across the Cursor → Augment Code → Trae/Qoder → Claude Code/Codex/OpenCode → WorkBuddy → Pi → Multica/Orca/AionUI toolchain, moving from single-agent use to Kanban-driven multi-agent collaboration. KappaPilot combines a Tauri desktop shell, the OpenCode agent runtime, and an authenticated browser gateway; it connects to OpenAlex, Materials Project, Zotero, and other sources via MCP, and links literature and crystal-data review, AI4Kappa thermal conductivity screening (300 K), inverse candidate generation, phonon and stability checks, and experimental proposals through editable workflows, scoped to Ag-based chalcogenides with at most four elements.',
+            content: 'Bringing LLM agents into materials research workflows, covering literature review, data analysis, materials design, and experimental planning. The flagship system **KappaPilot** extends the Ag-based ultralow-κ chalcogenide research above into automated materials design for this family.',
+            method: 'Building a Kanban-driven multi-agent research workflow and developing KappaPilot, which connects to OpenAlex, Materials Project, Zotero, and other scientific sources via MCP to automate literature and crystal-data review, thermal conductivity screening, inverse candidate generation, phonon and stability checks, and experimental proposal drafting.',
             results: [
               'Open-source thermal conductivity research agent **KappaPilot**: [Jack-Liu0227/KappaPilot](https://github.com/Jack-Liu0227/KappaPilot) (designing low-lattice-thermal-conductivity Ag-based chalcogenides, with 3D crystal preview, a cross-conversation tasks board, and traceable evidence) <span class="paper-tag">Open-Source Agent</span>',
               'National **Second Prize**, "AI + Education" Innovation Application Skills Competition (CAET): "Qitu Zhixue: Growing with AI, Inspiring New Thinking" (Team Leader, University OPC AI Agent Track, Nov. 2026)',
@@ -294,8 +292,8 @@ window.homepageContent = {
         scholarLinkText: 'View complete publication list on Google Scholar ↗',
         scholarUrl: 'https://scholar.google.com/citations?hl=en&user=jOu_s-sAAAAJ',
         items: [
-          '[1] **Yujie Liu**, Congran Jia, Yuzhou Hao, Xuejie Li, Yang Wang, Artem R. Oganov, Jun Sun, Xiangdong Ding, Turab Lookman*, Zhibin Gao*. **LLM-Assisted Design of Ultralow-κ Chalcogenides**. ***Advanced Science***, 2026: e78175. [DOI: 10.1002/advs.78175](https://doi.org/10.1002/advs.78175) <span class="paper-tag">First Author · Top Journal</span>',
-          '[2] Turab Lookman*, **Yujie Liu**, Zhibin Gao*. **Materials Informatics: Emergence to Autonomous Discovery in the Age of AI**. ***Advanced Materials***, 2026, 38(29): e2515941. [DOI: 10.1002/adma.202515941](https://doi.org/10.1002/adma.202515941) <span class="paper-tag">Second Author · Top Journal</span> <span class="paper-tag hot">Highly Cited</span>',
+          '[1] **Yujie Liu**, Congran Jia, Yuzhou Hao, Xuejie Li, Yang Wang, Artem R. Oganov, Jun Sun, Xiangdong Ding, Turab Lookman*, Zhibin Gao*. **LLM-Assisted Design of Ultralow-κ Chalcogenides**. ***Advanced Science***, 2026: e78175. [DOI: 10.1002/advs.78175](https://doi.org/10.1002/advs.78175) <span class="paper-tag">First Author</span>',
+          '[2] Turab Lookman*, **Yujie Liu**, Zhibin Gao*. **Materials Informatics: Emergence to Autonomous Discovery in the Age of AI**. ***Advanced Materials***, 2026, 38(29): e2515941. [DOI: 10.1002/adma.202515941](https://doi.org/10.1002/adma.202515941) <span class="paper-tag">Second Author</span> <span class="paper-tag hot">Highly Cited</span>',
           '[3] Yuzhou Hao, **Yujie Liu**, Xuejie Li, Turab Lookman, Xiangdong Ding, Jun Sun, Zhibin Gao*. **LLM-driven discovery for carbon allotropes with bond-network entropy**. ***Applied Physics Letters***, 2026, 128(10): 102103. [DOI: 10.1063/5.0314279](https://doi.org/10.1063/5.0314279) <span class="paper-tag">Second Author</span>',
           '[4] **Yujie Liu**, Xiaoying Wang, Yuzhou Hao, Xuejie Li, Jun Sun, Turab Lookman, Xiangdong Ding, Zhibin Gao*. **PINK: physical-informed machine learning for lattice thermal conductivity**. *Journal of Materials Informatics*, 2025, 5: 12. [DOI: 10.20517/jmi.2024.86](https://doi.org/10.20517/jmi.2024.86) | [arXiv:2503.17060](https://arxiv.org/abs/2503.17060) <span class="paper-tag">First Author</span>',
           '[5] **Yujie Liu#**, Zhenyu Wang#, Hang Lei#, Guoyu Zhang, Jiawei Xian, Zhibin Gao*, Jun Sun, Haifeng Song, Xiangdong Ding*. **Convolutional neural network-assisted prediction of elastic properties of inorganic crystals** (卷积神经网络辅助无机晶体弹性性质预测). *Acta Phys. Sin.*, 2025, 74(12): 120702. [DOI: 10.7498/aps.74.20250127](https://doi.org/10.7498/aps.74.20250127) <span class="paper-tag">Co-first Author</span>',
