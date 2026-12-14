@@ -879,6 +879,32 @@ main { min-width: 0; }
   color: #1e293b;
 }
 
+.resume-slide-onepage {
+  padding: 4mm 6mm;
+}
+.resume-slide-onepage .rs-banner { width: 49mm; }
+.resume-slide-onepage .rs-name { font-size: 21pt; margin-top: 1mm; }
+.resume-slide-onepage .rs-portrait { width: 21.5mm; height: 28.5mm; }
+.resume-slide-onepage .rs-meta { margin-top: -13mm; padding-right: 24mm; font-size: 8.8pt; line-height: 1.4; }
+.resume-slide-onepage .rs-meta-muted { font-size: 8.5pt; }
+.resume-slide-onepage .rs-section { margin-top: 2.2mm; }
+.resume-slide-onepage .rs-sec-title { margin: 0 0 1.3mm; padding-bottom: 0.6mm; font-size: 10.6pt; }
+.resume-slide-onepage .rs-edu-item { margin-bottom: 1.2mm; }
+.resume-slide-onepage .rs-edu-row { font-size: 8.8pt; grid-template-columns: 32mm 36mm 46mm 24mm 1fr; }
+.resume-slide-onepage .rs-edu-courses { margin: 0.4mm 0 0 1.5mm; font-size: 7.9pt; line-height: 1.25; }
+.resume-slide-onepage .rs-tl-item { margin-bottom: 1.8mm; }
+.resume-slide-onepage .rs-tl-item.compact-inline { margin-bottom: 1.2mm; }
+.resume-slide-onepage .rs-tl-head h3 { font-size: 9.2pt; }
+.resume-slide-onepage .rs-tl-period { font-size: 8.6pt; }
+.resume-slide-onepage .rs-bullets { margin: 0.4mm 0 0; padding-left: 3.5mm; font-size: 8.1pt; line-height: 1.28; }
+.resume-slide-onepage .rs-bullets > li { margin-bottom: 0.3mm; }
+.resume-slide-onepage .rs-pub-list { font-size: 7.5pt; line-height: 1.28; }
+.resume-slide-onepage .rs-pub-list li { margin-bottom: 0.7mm; }
+.resume-slide-onepage .rs-plain-bullets { font-size: 8.1pt; line-height: 1.32; padding-left: 3.8mm; }
+.resume-slide-onepage .rs-plain-bullets li { margin-bottom: 0.5mm; }
+.rs-prac-inline { margin: 0; font-size: 8.1pt; line-height: 1.28; }
+.rs-prac-inline strong { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; color: #0f172a; }
+
 .resume-workspace.is-editing [data-key] {
   outline: 1px dashed rgba(0, 112, 192, 0.45);
   outline-offset: 2px;
@@ -1084,7 +1110,8 @@ main { min-width: 0; }
 }
 
 @media (max-width: 820px) {
-  .resume-slide {
+  .resume-slide,
+  .resume-slide-onepage {
     width: 100%;
     min-height: auto;
     padding: 16px;
@@ -1093,11 +1120,13 @@ main { min-width: 0; }
     grid-template-columns: 1fr;
     justify-items: center;
   }
-  .rs-meta {
+  .rs-meta,
+  .resume-slide-onepage .rs-meta {
     margin-top: 8px;
     padding-right: 0;
   }
-  .rs-edu-row {
+  .rs-edu-row,
+  .resume-slide-onepage .rs-edu-row {
     grid-template-columns: 1fr;
   }
   .rs-gpa {

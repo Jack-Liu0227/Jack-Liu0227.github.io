@@ -3,20 +3,20 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="刘宇杰 | Yujie Liu 求职简历在线预览与编辑">
+    <meta name="description" content="刘宇杰 | Yujie Liu 求职简历在线预览与编辑（单页版）">
     <meta name="color-scheme" content="light">
-    <title>求职简历 (PPTX 预览与编辑) | 刘宇杰</title>
+    <title>求职简历 (单页 PPTX 预览与编辑) | 刘宇杰</title>
     <link rel="icon" href="assets/favicons/favicon.ico" sizes="16x16 32x32 48x48">
     <link rel="icon" type="image/png" href="assets/favicons/favicon-32.png" sizes="32x32">
-    <link rel="stylesheet" href="styles.css?v=20261214f">
+    <link rel="stylesheet" href="styles.css?v=20261214g">
     <script defer src="https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js"></script>
-    <script defer src="resume.js?v=20261214f"></script>
+    <script defer src="resume.js?v=20261214g"></script>
   </head>
   <body class="resume-body">
     <header class="resume-toolbar" id="resume-toolbar">
       <div class="resume-toolbar-left">
         <a href="index.html" class="cert-back-link">← 返回个人主页</a>
-        <span class="resume-toolbar-title">求职简历 · PPTX 模板预览与在线编辑</span>
+        <span class="resume-toolbar-title">求职简历（单页版）· PPTX 预览与在线编辑</span>
         <span class="resume-save-status" id="resume-save-status" aria-live="polite"></span>
       </div>
       <div class="resume-toolbar-actions">
@@ -29,8 +29,7 @@
     </header>
 
     <main class="resume-workspace" id="resume-workspace">
-      <!-- Slide 1 -->
-      <section class="resume-slide" data-slide="1" aria-label="简历第一页">
+      <section class="resume-slide resume-slide-onepage" data-slide="1" aria-label="单页求职简历">
         <div class="rs-header">
           <img src="assets/logos/header_banner.png" alt="西安交通大学" class="rs-banner">
           <h1 class="rs-name" data-key="name">刘宇杰</h1>
@@ -38,8 +37,8 @@
         </div>
 
         <div class="rs-meta">
-          <p data-key="meta1">政治面貌：中共党员　　英语水平：CET-6　　研究方向：材料信息学 / AI Agent / 计算材料</p>
-          <p data-key="meta2">联系电话：176-7117-1543　　邮箱：liu_yujie@stu.xjtu.edu.cn</p>
+          <p data-key="meta1">政治面貌：中共党员　　英语：CET-6　　研究方向：材料信息学 / AI Agent / 计算材料</p>
+          <p data-key="meta2">电话：176-7117-1543　　邮箱：liu_yujie@stu.xjtu.edu.cn</p>
           <p class="rs-meta-muted" data-key="meta3">GitHub：github.com/Jack-Liu0227　　个人主页：jack-liu0227.github.io</p>
         </div>
 
@@ -53,7 +52,7 @@
               <span data-key="edu1_degree">硕博连读</span>
               <span class="rs-gpa" data-key="edu1_gpa">GPA：3.958/5</span>
             </div>
-            <p class="rs-edu-courses" data-key="edu1_courses">主修课程：计算方法、有限元方法及 CAE 软件应用、计算材料学、Physical Properties of Materials 等（导师：Turab Lookman 教授，APS Fellow）。</p>
+            <p class="rs-edu-courses" data-key="edu1_courses">导师：Turab Lookman 教授 (APS Fellow)｜主修：计算方法、有限元与 CAE、计算材料学、Physical Properties of Materials</p>
           </div>
           <div class="rs-edu-item">
             <div class="rs-edu-row">
@@ -76,15 +75,8 @@
                 <span class="rs-tl-period" data-key="p1_period">2025.09 — 至今</span>
               </div>
               <ul class="rs-bullets">
-                <li><strong>研究内容：</strong><span data-key="p1_content">评估通用大语言模型对合金力学性能的预测能力，刻画面对陌生成分、工艺与性能区间时的分布外（OOD）泛化表现，并建设支撑研究的开源金属材料数据库 matdb。</span></li>
-                <li><strong>研究方法：</strong><span data-key="p1_method">以 Wasserstein 距离量化测试分布偏移并构建 OOD 基准，对比两类外推失效模式；基于 Web + 后端 + PostgreSQL（Docker Compose）开发 matdb，收录铝合金、HEA、钢与钛合金数据，支持授权访问、SHA-256 校验下载、基线预测与多目标逆向设计。</span></li>
-                <li><strong>工作成果：</strong>
-                  <ul class="rs-sublist">
-                    <li data-key="p1_r1">Turab Lookman*, Yujie Liu, Zhibin Gao*. Materials informatics: Emergence to autonomous discovery in the age of ai. Advanced Materials, 2026, 38(29): e2515941.（二作 · 顶刊 · 高被引）</li>
-                    <li data-key="p1_r2">Yujie Liu, et al. 两篇合金 OOD 泛化基准与 ML 失效机制论文（Under peer review, 2026，见代表作 [6][7]）</li>
-                    <li data-key="p1_r3">开源金属材料数据库 matdb：github.com/Jack-Liu0227/AlloyDatabase</li>
-                  </ul>
-                </li>
+                <li><strong>内容与方法：</strong><span data-key="p1_focus">评估通用 LLM 预测合金力学性能的分布外（OOD）泛化表现，以 Wasserstein 距离量化分布偏移并对比陌生成分/工艺与未知性能区间两类失效模式；基于 Web + 后端 + PostgreSQL (Docker Compose) 开发 matdb，收录 Al/HEA/钢/钛合金，支持授权访问、SHA-256 校验下载、基线预测与多目标逆向设计。</span></li>
+                <li><strong>工作成果：</strong><span data-key="p1_result">Adv. Mater. 2026 (二作·顶刊·高被引)；两篇合金 OOD 论文在审 [6][7]；开源金属材料数据库 matdb (github.com/Jack-Liu0227/AlloyDatabase)。</span></li>
               </ul>
             </article>
 
@@ -94,15 +86,8 @@
                 <span class="rs-tl-period" data-key="p2_period">2023.09 — 2025.09</span>
               </div>
               <ul class="rs-bullets">
-                <li><strong>研究内容：</strong><span data-key="p2_content">建立晶格热导率与弹性性质的机器学习快速预测模型，并在此基础上以大语言模型辅助逆向设计超低晶格热导率硫族化物。</span></li>
-                <li><strong>研究方法：</strong><span data-key="p2_method">采用物理信息机器学习（PINK）预测晶格热导率，利用卷积神经网络（CNN）预测无机晶体弹性性质；结合晶体图神经网络（GNN）性质预测模型与大语言模型，完成超低晶格热导率硫族化物的筛选与逆向设计。</span></li>
-                <li><strong>工作成果：</strong>
-                  <ul class="rs-sublist">
-                    <li data-key="p2_r1">Yujie Liu, et al. LLM-Assisted Design of Ultralow-κ Chalcogenides. Advanced Science, 2026: e78175.（一作 · 顶刊）</li>
-                    <li data-key="p2_r2">Yujie Liu, et al. PINK: physical-informed machine learning for lattice thermal conductivity. J. Mater. Inf., 2025, 5: 12.（一作）</li>
-                    <li data-key="p2_r3">刘宇杰#, 王振宇#, 雷航#, 等. 卷积神经网络辅助无机晶体弹性性质预测. 物理学报, 2025, 74(12): 120702.（共一）</li>
-                  </ul>
-                </li>
+                <li><strong>内容与方法：</strong><span data-key="p2_focus">采用物理信息机器学习（PINK）预测晶格热导率，利用 CNN 预测无机晶体弹性性质；结合晶体 GNN 性质预测模型与大语言模型，完成超低晶格热导率硫族化物的筛选与逆向设计。</span></li>
+                <li><strong>工作成果：</strong><span data-key="p2_result">Adv. Sci. 2026 (一作·顶刊)；J. Mater. Inf. 2025 (一作)；物理学报 2025 (共一)。</span></li>
               </ul>
             </article>
 
@@ -112,94 +97,74 @@
                 <span class="rs-tl-period" data-key="p3_period">2025.03 — 至今</span>
               </div>
               <ul class="rs-bullets">
-                <li><strong>研究内容：</strong><span data-key="p3_content">将大语言模型智能体引入科研流程，覆盖文献调研、数据分析、材料设计与实验方案生成；代表性系统 KappaPilot 延续上述 Ag 基硫族化物超低晶格热导率研究，面向该体系开展自动化材料设计。</span></li>
-                <li><strong>研究方法：</strong><span data-key="p3_method">基于 Cursor → Augment Code → Claude Code/Codex/OpenCode → Multica/Orca 工具链迭代开发任务看板驱动的多 Agent 协同。KappaPilot 采用 Tauri + OpenCode + 浏览器网关架构，通过 MCP 接入 OpenAlex、Materials Project、Zotero 等，串联 300 K AI4Kappa 筛选、候选逆向生成、稳定性校验与实验方案起草（限定不超过四元的 Ag 基硫族化合物）。</span></li>
-                <li><strong>工作成果：</strong>
-                  <ul class="rs-sublist">
-                    <li data-key="p3_r1">开源热导率研究智能体 KappaPilot：github.com/Jack-Liu0227/KappaPilot（聚焦 Ag 基硫族化物低晶格热导率材料设计）</li>
-                    <li data-key="p3_r2">2026.11 中国教育技术协会“AI+教育”创新应用技能大赛全国二等奖两项：《启途智学》（团队负责人）、《览籍智研》（团队成员）</li>
-                    <li data-key="p3_r3">2026.01 玻尔 + SciMaster 科研智能体开发大赛优秀奖（ResearchMind 队）；2025.07 西安交通大学“火山杯”AI 创新大赛三等奖（《深度调研助手》）</li>
-                  </ul>
-                </li>
+                <li><strong>内容与方法：</strong><span data-key="p3_focus">迭代多 Agent 任务看板协同工作流（Cursor→Claude Code/Codex/OpenCode→Multica/Orca）；KappaPilot 采用 Tauri + OpenCode + 浏览器网关 + MCP（OpenAlex/MP/Zotero），面向 ≤4 元 Ag 基硫族化物串联文献调研、300 K AI4Kappa 筛选、逆向生成、稳定性校验与实验方案起草。</span></li>
+                <li><strong>工作成果：</strong><span data-key="p3_result">开源智能体 KappaPilot (github.com/Jack-Liu0227/KappaPilot)；2026.11 CAET“AI+教育”全国二等奖×2（《启途智学》负责人、《览籍智研》成员）；2026.01 玻尔+SciMaster 优秀奖（ResearchMind）；2025.07 西交“火山杯”三等奖（《深度调研助手》）。</span></li>
               </ul>
             </article>
-          </div>
-        </div>
-      </section>
 
-      <!-- Slide 2 -->
-      <section class="resume-slide" data-slide="2" aria-label="简历第二页">
-        <div class="rs-section">
-          <h2 class="rs-sec-title" data-key="s2_proj_title">科研项目（续）</h2>
-          <div class="rs-timeline">
             <article class="rs-tl-item">
               <div class="rs-tl-head">
                 <h3 data-key="p4_title">碳基材料用于分相传输 Zn 空气电池正极（国家级大创项目负责人）</h3>
                 <span class="rs-tl-period" data-key="p4_period">2021.01 — 2022.09</span>
               </div>
               <ul class="rs-bullets">
-                <li><strong>研究内容：</strong><span data-key="p4_content">制备用于分相传输锌空气电池正极的碳基双功能多孔骨架，并优化其制备工艺。</span></li>
-                <li><strong>研究方法：</strong><span data-key="p4_method">采用 3D 打印成型，结合冷冻干燥、碳化与电沉积工艺，调控骨架孔结构与电化学性能。</span></li>
-                <li><strong>工作成果：</strong><span data-key="p4_r1">国家授权发明专利一项：《一种基于 3D 打印的锌空气电池复合正极的制备方法》（已授权，第二发明人）</span></li>
+                <li><strong>内容与方法：</strong><span data-key="p4_focus">面向分相传输锌空气电池正极，采用 3D 打印结合冷冻干燥、碳化与电沉积工艺调控碳基双功能多孔骨架孔结构与电化学性能。</span></li>
+                <li><strong>工作成果：</strong><span data-key="p4_result">国家授权发明专利《一种基于 3D 打印的锌空气电池复合正极的制备方法》（已授权，第二发明人）。</span></li>
               </ul>
             </article>
           </div>
         </div>
 
         <div class="rs-section">
-          <h2 class="rs-sec-title" data-key="s2_pub_title">代表性学术论文</h2>
+          <h2 class="rs-sec-title" data-key="s1_pub_title">代表性学术论文</h2>
           <ol class="rs-pub-list">
-            <li data-key="pub1">[1] Yujie Liu, Congran Jia, Yuzhou Hao, ..., Turab Lookman*, Zhibin Gao*. LLM-Assisted Design of Ultralow-κ Chalcogenides. Advanced Science, 2026: e78175. [一作 · 顶刊]</li>
-            <li data-key="pub2">[2] Turab Lookman*, Yujie Liu, Zhibin Gao*. Materials Informatics: Emergence to Autonomous Discovery in the Age of AI. Advanced Materials, 2026, 38(29): e2515941. [二作 · 顶刊 · 高被引]</li>
-            <li data-key="pub3">[3] Yuzhou Hao, Yujie Liu, Xuejie Li, ..., Zhibin Gao*. LLM-driven discovery for carbon allotropes with bond-network entropy. Applied Physics Letters, 2026, 128(10): 102103. [二作]</li>
-            <li data-key="pub4">[4] Yujie Liu, Xiaoying Wang, Yuzhou Hao, ..., Zhibin Gao*. PINK: physical-informed machine learning for lattice thermal conductivity. Journal of Materials Informatics, 2025, 5: 12. [一作]</li>
+            <li data-key="pub1">[1] Y. Liu, C. Jia, Y. Hao, ..., T. Lookman*, Z. Gao*. LLM-Assisted Design of Ultralow-κ Chalcogenides. Adv. Sci., 2026: e78175. [一作·顶刊]</li>
+            <li data-key="pub2">[2] T. Lookman*, Y. Liu, Z. Gao*. Materials Informatics: Emergence to Autonomous Discovery in the Age of AI. Adv. Mater., 2026, 38(29): e2515941. [二作·顶刊·高被引]</li>
+            <li data-key="pub3">[3] Y. Hao, Y. Liu, ..., Z. Gao*. LLM-driven discovery for carbon allotropes with bond-network entropy. Appl. Phys. Lett., 2026, 128(10): 102103. [二作]</li>
+            <li data-key="pub4">[4] Y. Liu, X. Wang, Y. Hao, ..., Z. Gao*. PINK: physical-informed machine learning for lattice thermal conductivity. J. Mater. Inf., 2025, 5: 12. [一作]</li>
             <li data-key="pub5">[5] 刘宇杰#, 王振宇#, 雷航#, ..., 高志斌*, 丁向东*. 卷积神经网络辅助无机晶体弹性性质预测. 物理学报, 2025, 74(12): 120702. [共一]</li>
-            <li data-key="pub6">[6] Yujie Liu, et al. Quantifying Out-of-Distribution Data Severity with Wasserstein Distances: Benchmarking Large Language Models for Alloy Property Prediction (Under peer review, 2026) [审稿中]</li>
-            <li data-key="pub7">[7] Yujie Liu, et al. Machine Learning for Materials Fails Differently on Unfamiliar Composition and Processing than on Unprecedented Properties (Under peer review, 2026) [审稿中]</li>
+            <li data-key="pub6">[6] Y. Liu, et al. Quantifying Out-of-Distribution Data Severity with Wasserstein Distances: Benchmarking LLMs for Alloy Property Prediction (Under review, 2026)</li>
+            <li data-key="pub7">[7] Y. Liu, et al. Machine Learning for Materials Fails Differently on Unfamiliar Composition and Processing than on Unprecedented Properties (Under review, 2026)</li>
           </ol>
         </div>
 
         <div class="rs-section">
-          <h2 class="rs-sec-title" data-key="s2_awd_title">荣誉奖励与技能资质</h2>
+          <h2 class="rs-sec-title" data-key="s1_awd_title">荣誉奖励与技能资质</h2>
           <ul class="rs-plain-bullets">
             <li data-key="awd1">2026.11 中国教育技术协会“AI+教育”创新应用技能大赛 全国二等奖（《启途智学》团队负责人；《览籍智研》团队成员）</li>
-            <li data-key="awd2">2026.01 玻尔 + SciMaster 科研智能体开发大赛 优秀奖（ResearchMind 队）</li>
-            <li data-key="awd3">2025.07 西安交通大学“人工智能先导计划”——“火山杯”人工智能创新大赛 三等奖（《深度调研助手》）</li>
-            <li data-key="awd4">2024.12 中国移动创客马拉松大赛（AI+行业应用专题赛）三等奖（《智热未来——AI驱动的热界面材料创新》）</li>
-            <li data-key="awd5">2023—2024 西安交通大学校级一等学业奖学金；2022 国家授权发明专利（第二发明人）；2019—2021 国家励志奖学金（连续两届）、校优秀学生干部</li>
-            <li data-key="awd6">技能栈：Python（PyTorch / pymatgen / FastAPI）、TypeScript / React、Rust（Tauri）、Docker / PostgreSQL、AI Agent &amp; MCP 开发</li>
+            <li data-key="awd2">2026.01 玻尔 + SciMaster 科研智能体开发大赛 优秀奖（ResearchMind 队）；2025.07 西交“火山杯”AI 创新大赛 三等奖（《深度调研助手》）</li>
+            <li data-key="awd3">2024.12 中国移动创客马拉松（AI+行业应用）三等奖（《智热未来》）；2022 国家授权发明专利（第二发明人，已授权）</li>
+            <li data-key="awd4">2023—2024 西安交通大学校级一等学业奖学金；2019—2021 国家励志奖学金（连续两届）、武汉理工大学校优秀学生干部</li>
+            <li data-key="awd5">技能栈：Python (PyTorch/pymatgen/FastAPI)、TypeScript/React、Rust (Tauri)、Docker/PostgreSQL、AI Agent &amp; MCP 开发</li>
           </ul>
         </div>
 
         <div class="rs-section">
-          <h2 class="rs-sec-title" data-key="s2_prac_title">社会实践 &amp; 学生工作</h2>
+          <h2 class="rs-sec-title" data-key="s1_prac_title">社会实践 &amp; 学生工作</h2>
           <div class="rs-timeline">
-            <article class="rs-tl-item compact">
+            <article class="rs-tl-item compact-inline">
               <div class="rs-tl-head">
-                <h3 data-key="pr1_title">WSP-全职妈妈再就业帮扶</h3>
+                <p class="rs-prac-inline"><strong data-key="pr1_title">WSP-全职妈妈再就业帮扶：</strong><span data-key="pr1_desc">基于 Coze 平台搭建简历生成、岗位查询、岗位推荐与法规咨询智能体，辅助全职妈妈再就业。</span></p>
                 <span class="rs-tl-period" data-key="pr1_period">2025.09 — 2026.03</span>
               </div>
-              <p class="rs-prac-desc" data-key="pr1_desc">基于 Coze 平台搭建简历生成、岗位查询、岗位推荐与法规咨询智能体，辅助全职妈妈再就业。</p>
             </article>
-            <article class="rs-tl-item compact">
+            <article class="rs-tl-item compact-inline">
               <div class="rs-tl-head">
-                <h3 data-key="pr2_title">挑战杯暑期社会实践</h3>
+                <p class="rs-prac-inline"><strong data-key="pr2_title">挑战杯暑期社会实践：</strong><span data-key="pr2_desc">调研材料学院团委赴挑战杯志愿服务情况，负责问卷调查、实地走访与数据分析。</span></p>
                 <span class="rs-tl-period" data-key="pr2_period">2024.07 — 2024.09</span>
               </div>
-              <p class="rs-prac-desc" data-key="pr2_desc">调研材料学院团委赴挑战杯志愿服务情况，负责问卷调查、实地走访与数据分析。</p>
             </article>
-            <article class="rs-tl-item compact">
+            <article class="rs-tl-item compact-inline">
               <div class="rs-tl-head">
-                <h3 data-key="pr3_title">学院综合办公室学生助理</h3>
+                <p class="rs-prac-inline"><strong data-key="pr3_title">学院综合办公室学生助理：</strong><span data-key="pr3_desc">协助老师完成学院各部门间沟通协调与日常会议组织工作。</span></p>
                 <span class="rs-tl-period" data-key="pr3_period">2023.02 — 2023.06</span>
               </div>
-              <p class="rs-prac-desc" data-key="pr3_desc">协助老师完成学院各部门间沟通协调与日常会议组织工作。</p>
             </article>
           </div>
         </div>
 
         <div class="rs-section">
-          <h2 class="rs-sec-title" data-key="s2_hobby_title">兴趣爱好与自我评价</h2>
+          <h2 class="rs-sec-title" data-key="s1_hobby_title">兴趣爱好与自我评价</h2>
           <ul class="rs-plain-bullets">
             <li data-key="hob1">科研之外长期实践 AI 编程工具与 Vibe Coding 开发工作流，致力于以多 Agent 协同架构提升科研与工程效率。</li>
             <li data-key="hob2">热爱运动（篮球）与音乐，具备良好的团队协作、跨学科沟通与抗压能力。</li>
