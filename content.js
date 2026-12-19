@@ -7,7 +7,7 @@ window.homepageContent = {
       name: '刘宇杰',
       position: '博士研究生（硕博连读）',
       supervisor: '导师：Turab Lookman 教授（美国物理学会会士 APS Fellow）',
-      badges: ['中共党员', '英语 CET-6', 'GPA: 3.958/5', '材料信息学', '机器学习预测', '大模型逆向设计', 'AI Agent'],
+      badges: ['中共党员', '英语 CET-6', 'GPA: 3.958/5', '计算材料学', '材料信息学', '机器学习预测', '大模型逆向设计', 'AI Agent'],
       affiliations: [
         '西安交通大学 材料科学与工程学院',
         '金属材料强度国家重点实验室 / 多孔金属材料国家重点实验室'
@@ -26,15 +26,8 @@ window.homepageContent = {
         title: '个人简介',
         paragraphs: [
           '我是西安交通大学材料科学与工程学院硕博连读研究生，导师为 **Turab Lookman 教授**（美国物理学会会士 APS Fellow，前美国洛斯阿拉莫斯国家实验室资深科学家）。本科毕业于武汉理工大学新能源材料与器件专业（保研至西安交通大学）。',
-          '我的研究方向为**材料信息学（Materials Informatics）**，关注如何提高机器学习与大语言模型（LLMs）在材料性能预测中的准确性与外推能力，并将其用于新材料的逆向设计。目前的工作沿三条主线展开：一是建立晶格热导率与弹性性质的快速预测模型，并以大语言模型辅助设计超低晶格热导率硫族化物；二是评估大语言模型在合金力学性能预测中的分布外（OOD）泛化能力，同时建设开源金属材料数据库作为数据基础；三是将上述方法封装为科研智能体，使文献调研、候选筛选到实验方案起草的流程自动化。相关成果发表于 ***Advanced Science***（第一作者）、***Advanced Materials***、***Applied Physics Letters*** 等期刊。',
-          '科研之外，我长期关注 AI 编程工具与 Vibe Coding 开发方式，个人工作流从单一 Agent 逐步迭代到多 Agent 任务看板协同，相关智能体作品获中国教育技术协会“AI+教育”创新应用技能大赛全国二等奖。平时喜欢打篮球、听音乐。欢迎各位学术同仁与朋友交流合作！'
-        ],
-        skillsTitle: '核心技能：',
-        skills: [
-          'Python（PyTorch / pymatgen / FastAPI）',
-          '机器学习与图网络（GNN / CNN）',
-          '大语言模型与 AI Agent（MCP）',
-          '计算材料与材料数据库（PostgreSQL）'
+          '我立足**材料科学与工程与计算材料学**背景（熟练使用 VASP、LAMMPS、GPUMD、ASE、pymatgen 等第一性原理与分子动力学模拟工具），围绕**材料信息学（Materials Informatics）**开展研究，重点提高机器学习与大语言模型（LLMs）在材料性能预测中的准确性与外推能力，并将其用于新材料的逆向设计。目前的工作沿三条主线展开：一是建立晶格热导率与弹性性质的快速预测模型，并以大语言模型辅助设计超低晶格热导率硫族化物；二是评估大语言模型在合金力学性能预测中的分布外（OOD）泛化能力，同时建设开源金属材料数据库作为数据基础；三是将上述方法封装为科研智能体，使文献调研、候选筛选到实验方案起草的流程自动化。相关成果发表于 ***Advanced Science***（第一作者）、***Advanced Materials***、***Applied Physics Letters*** 等期刊。',
+          '科研之外，我长期关注计算材料与 AI 前沿科研工具探索，相关智能体作品获中国教育技术协会“AI+教育”创新应用技能大赛全国二等奖。平时喜欢打篮球、听音乐。欢迎各位学术同仁与朋友交流合作！'
         ]
       },
       education: {
@@ -57,12 +50,29 @@ window.homepageContent = {
           }
         ]
       },
+      skills: {
+        title: '核心技能',
+        items: [
+          {
+            label: '材料计算与模拟：',
+            description: '熟练使用 VASP（第一性原理计算）、LAMMPS、GPUMD（分子动力学模拟）、ASE 及 pymatgen（晶体结构建模与热输运/力学性质分析），具备多孔碳基能源材料制备与电化学表征基础。'
+          },
+          {
+            label: '材料信息学与机器学习：',
+            description: '精通 Python（PyTorch / scikit-learn / FastAPI），具备物理信息机器学习、图神经网络（GNN）与卷积神经网络（CNN）在晶格热导率、弹性性质及合金力学性能预测中的建模经验。'
+          },
+          {
+            label: '大语言模型与科研智能体：',
+            description: '具备 LLM 材料性质预测与逆向设计、分布外（OOD）泛化评估、材料数据库（PostgreSQL）及基于 MCP 的科研 AI Agent 自动化工作流开发经验。'
+          }
+        ]
+      },
       projects: {
         title: '核心科研项目',
         items: [
           {
             period: '2025.09 — 至今',
-            title: '大语言模型在金属材料中的性能预测与设计（含开源数据库 matdb）',
+            title: '大语言模型在金属材料中的性能预测与设计',
             role: '课题负责人',
             content: '评估通用大语言模型对合金力学性能的预测能力，重点刻画其面对陌生成分、工艺与性能区间时的分布外（OOD）泛化表现，并建设支撑该研究的开源金属材料数据库 matdb。',
             method: '以 Wasserstein 距离量化测试数据相对训练分布的偏移程度，构建大语言模型合金性能预测的 OOD 基准，并对比“陌生成分/工艺”与“前所未有的性能值”两类外推场景下的失效模式；开发开源金属材料数据库 matdb，收录铝合金、高熵合金（HEA）、钢与钛合金数据，提供数据集检索与固定版本下载、基线模型预测与多目标成分逆向设计接口。',
@@ -87,7 +97,7 @@ window.homepageContent = {
           },
           {
             period: '2025.03 — 至今',
-            title: '科研 AI Agent 智能体架构与自动化工作流（含开源项目 KappaPilot）',
+            title: '科研 AI Agent 智能体架构与自动化工作流',
             role: '课题负责人',
             content: '将大语言模型智能体引入材料科研流程，覆盖文献调研、数据分析、材料设计与实验方案生成等环节。代表性系统 **KappaPilot** 延续上述 Ag 基硫族化物超低晶格热导率研究，面向该体系开展自动化材料设计。',
             method: '构建任务看板驱动的多 Agent 协同科研工作流；开发热导率研究智能体 KappaPilot，通过 MCP 接入 OpenAlex、Materials Project、Zotero 等数据源，串联文献与晶体数据调研、热导率筛选、候选结构逆向生成、声子与稳定性校验及实验方案起草。',
@@ -142,26 +152,6 @@ window.homepageContent = {
           { period: '2020 — 2021', institution: '国家励志奖学金（连续两届）', detail: '武汉理工大学 (2019–2020、2020–2021 学年)' },
           { period: '2020 — 2021', institution: '武汉理工大学 校优秀学生干部', detail: '2020–2021 学年' }
         ]
-      },
-      practice: {
-        title: '社会实践 & 学生工作',
-        items: [
-          {
-            period: '2025.09 — 2026.03',
-            institution: 'WSP-全职妈妈再就业帮扶',
-            detail: '基于 Coze 平台搭建简历生成、岗位查询、岗位推荐与法规咨询智能体，辅助全职妈妈再就业。'
-          },
-          {
-            period: '2024.07 — 2024.09',
-            institution: '挑战杯暑期社会实践',
-            detail: '调研材料学院团委赴挑战杯志愿服务情况，负责问卷调查、实地走访与数据分析。'
-          },
-          {
-            period: '2023.02 — 2023.06',
-            institution: '学院综合办公室学生助理',
-            detail: '协助老师完成学院各部门间沟通协调与日常会议组织工作。'
-          }
-        ]
       }
     },
     labels: {
@@ -182,7 +172,7 @@ window.homepageContent = {
       name: 'Yujie Liu',
       position: 'Ph.D. Student',
       supervisor: 'Supervisor: Prof. Turab Lookman (Fellow of APS)',
-      badges: ['CPC Member', 'CET-6', 'GPA: 3.958/5', 'Materials Informatics', 'ML Prediction', 'LLM Inverse Design', 'AI Agent'],
+      badges: ['CPC Member', 'CET-6', 'GPA: 3.958/5', 'Computational Materials', 'Materials Informatics', 'ML Prediction', 'LLM Inverse Design', 'AI Agent'],
       affiliations: [
         'School of Materials Science and Engineering, Xi\'an Jiaotong University',
         'State Key Laboratory for Mechanical Behavior of Materials / State Key Laboratory of Porous Metal Materials'
@@ -201,15 +191,8 @@ window.homepageContent = {
         title: 'About Me',
         paragraphs: [
           'I am a Ph.D. student (direct Ph.D. track) in the School of Materials Science and Engineering at Xi\'an Jiaotong University, supervised by **Prof. Turab Lookman** (Fellow of the American Physical Society, APS, former Senior Scientist at Los Alamos National Laboratory). I received my Bachelor\'s degree in New Energy Materials and Devices from Wuhan University of Technology (recommended for exemption from the National Entrance Exam to XJTU).',
-          'My research lies in **Materials Informatics**, focusing on making machine learning and large language models (LLMs) more accurate and more reliable in extrapolation for materials property prediction, and applying them to inverse materials design. My work follows three lines: (1) fast prediction models for lattice thermal conductivity and elastic properties, together with LLM-assisted design of ultralow-κ chalcogenides; (2) evaluating the out-of-distribution (OOD) generalization of LLMs in alloy mechanical property prediction, supported by an open-source alloy materials database; and (3) packaging these methods into scientific AI agents that automate the path from literature review and candidate screening to experimental planning. Results have appeared in ***Advanced Science*** (first author), ***Advanced Materials***, and ***Applied Physics Letters***.',
-          'Beyond research, I follow AI coding tools and Vibe Coding closely, and have evolved my own workflow from a single agent to Kanban-driven multi-agent collaboration; related agent work received a National Second Prize at the CAET "AI + Education" Innovation Application Skills Competition. In my spare time, I enjoy basketball and music. Academic discussions and collaborations are always welcome!'
-        ],
-        skillsTitle: 'Core Skills:',
-        skills: [
-          'Python (PyTorch / pymatgen / FastAPI)',
-          'ML & Graph Networks (GNN / CNN)',
-          'LLMs & AI Agents (MCP)',
-          'Computational Materials & Databases (PostgreSQL)'
+          'Grounded in **Materials Science and Engineering and Computational Materials** (proficient with VASP, LAMMPS, GPUMD, ASE, and pymatgen for first-principles and molecular dynamics simulations), my research centers on **Materials Informatics**, focusing on making machine learning and large language models (LLMs) more accurate and more reliable in extrapolation for materials property prediction, and applying them to inverse materials design. My work follows three lines: (1) fast prediction models for lattice thermal conductivity and elastic properties, together with LLM-assisted design of ultralow-κ chalcogenides; (2) evaluating the out-of-distribution (OOD) generalization of LLMs in alloy mechanical property prediction, supported by an open-source alloy materials database; and (3) packaging these methods into scientific AI agents that automate the path from literature review and candidate screening to experimental planning. Results have appeared in ***Advanced Science*** (first author), ***Advanced Materials***, and ***Applied Physics Letters***.',
+          'Beyond research, I actively explore computational materials and AI-enabled scientific automation; related agent work received a National Second Prize at the CAET "AI + Education" Innovation Application Skills Competition. In my spare time, I enjoy basketball and music. Academic discussions and collaborations are always welcome!'
         ]
       },
       education: {
@@ -232,12 +215,29 @@ window.homepageContent = {
           }
         ]
       },
+      skills: {
+        title: 'Core Skills',
+        items: [
+          {
+            label: 'Computational Materials & Simulation: ',
+            description: 'Proficient in VASP (first-principles calculations), LAMMPS, GPUMD (molecular dynamics simulations), ASE, and pymatgen (crystal modeling, thermal transport & mechanical property analysis), with hands-on experience in porous carbon-based energy materials synthesis and electrochemical testing.'
+          },
+          {
+            label: 'Materials Informatics & Machine Learning: ',
+            description: 'Proficient in Python (PyTorch / scikit-learn / FastAPI), experienced in physics-informed ML, graph neural networks (GNN), and convolutional neural networks (CNN) for predicting lattice thermal conductivity, elastic moduli, and alloy mechanical properties.'
+          },
+          {
+            label: 'LLMs & Scientific AI Agents: ',
+            description: 'Experienced in LLM-assisted property prediction and inverse materials design, out-of-distribution (OOD) generalization benchmarking, materials databases (PostgreSQL), and MCP-based multi-agent automated research workflows.'
+          }
+        ]
+      },
       projects: {
         title: 'Core Research Projects',
         items: [
           {
             period: '2025.09 - Present',
-            title: 'Large Language Models in Metal Materials: Property Prediction and Autonomous Design (incl. matdb)',
+            title: 'Large Language Models in Metal Materials: Property Prediction and Autonomous Design',
             role: 'Project Leader',
             content: 'Evaluating how well general-purpose LLMs predict alloy mechanical properties, with emphasis on their out-of-distribution (OOD) generalization to unfamiliar compositions, processing routes, and property ranges, and building matdb, an open-source alloy materials database that supports this research.',
             method: 'Quantifying the shift of test data from the training distribution with Wasserstein distances to build an OOD benchmark for LLM-based alloy property prediction, and comparing failure modes under unfamiliar composition/processing versus unprecedented property values; developing matdb (covering aluminum alloys, HEAs, steels, and titanium alloys) with dataset search, pinned-version downloads, baseline model prediction, and multi-objective composition inverse design.',
@@ -262,7 +262,7 @@ window.homepageContent = {
           },
           {
             period: '2025.03 - Present',
-            title: 'Scientific AI Agents & Workflow Automation (incl. KappaPilot)',
+            title: 'Scientific AI Agents & Workflow Automation',
             role: 'Project Leader',
             content: 'Bringing LLM agents into materials research workflows, covering literature review, data analysis, materials design, and experimental planning. The flagship system **KappaPilot** extends the Ag-based ultralow-κ chalcogenide research above into automated materials design for this family.',
             method: 'Building a Kanban-driven multi-agent research workflow and developing KappaPilot, which connects to OpenAlex, Materials Project, Zotero, and other scientific sources via MCP to automate literature and crystal-data review, thermal conductivity screening, inverse candidate generation, phonon and stability checks, and experimental proposal drafting.',
@@ -316,26 +316,6 @@ window.homepageContent = {
           { period: '2022', institution: 'Authorized National Invention Patent: A method for preparing 3D-printed composite cathode for zinc-air batteries', detail: 'Second Inventor, Granted' },
           { period: '2020 - 2021', institution: 'National Encouragement Scholarship (Consecutive 2 Years)', detail: 'Wuhan University of Technology (2019–2020, 2020–2021)' },
           { period: '2020 - 2021', institution: 'Outstanding Student Leader, Wuhan University of Technology', detail: '2020–2021 Academic Year' }
-        ]
-      },
-      practice: {
-        title: 'Social Practice & Student Work',
-        items: [
-          {
-            period: '2025.09 - 2026.03',
-            institution: 'WSP — Re-employment Support for Full-Time Mothers',
-            detail: 'Built AI agents on the Coze platform for resume generation, job search, job recommendation, and labor-regulation consultation to assist full-time mothers returning to work.'
-          },
-          {
-            period: '2024.07 - 2024.09',
-            institution: '"Challenge Cup" Summer Social Practice',
-            detail: 'Investigated volunteer services organized by the School Youth League Committee for the Challenge Cup, responsible for questionnaire surveys, field visits, and data analysis.'
-          },
-          {
-            period: '2023.02 - 2023.06',
-            institution: 'Student Assistant, School General Office',
-            detail: 'Assisted faculty with inter-departmental communication, coordination, and routine meeting organization across the School.'
-          }
         ]
       }
     },

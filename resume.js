@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const STORAGE_KEY = 'resume_ppt_edits_v4';
+  const STORAGE_KEY = 'resume_ppt_edits_v5';
   const editToggle = document.getElementById('resume-edit-toggle');
   const resetBtn = document.getElementById('resume-reset-btn');
   const exportPptxBtn = document.getElementById('resume-export-pptx');
@@ -107,25 +107,25 @@
 
       const addSection = (slide, title, topCm) => {
         slide.addText(title, {
-          x: cm(0.60), y: cm(topCm), w: cm(17.85), h: cm(0.46),
-          fontFace: 'Microsoft YaHei', fontSize: 11.0, bold: true, color: BLUE, margin: 0
+          x: cm(0.45), y: cm(topCm), w: cm(18.15), h: cm(0.48),
+          fontFace: 'Microsoft YaHei', fontSize: 12.0, bold: true, color: BLUE, margin: 0
         });
         slide.addShape(pptx.ShapeType.rect, {
-          x: cm(0.60), y: cm(topCm + 0.45), w: cm(17.85), h: cm(0.035),
+          x: cm(0.45), y: cm(topCm + 0.48), w: cm(18.15), h: cm(0.038),
           fill: { color: BLUE }, line: { color: BLUE, width: 0 }
         });
       };
 
       const addDashLine = (slide, topCm, heightCm) => {
         slide.addShape(pptx.ShapeType.line, {
-          x: cm(0.76), y: cm(topCm), w: 0, h: cm(heightCm),
-          line: { color: BLUE, width: 0.95, dashType: 'dash' }
+          x: cm(0.61), y: cm(topCm), w: 0, h: cm(heightCm),
+          line: { color: BLUE, width: 1.0, dashType: 'dash' }
         });
       };
 
       const addDot = (slide, topCm, offsetY = 0.14) => {
         slide.addShape(pptx.ShapeType.ellipse, {
-          x: cm(0.69), y: cm(topCm + offsetY), w: cm(0.14), h: cm(0.14),
+          x: cm(0.54), y: cm(topCm + offsetY), w: cm(0.14), h: cm(0.14),
           fill: { color: BLUE }, line: { color: BLUE, width: 0 }
         });
       };
@@ -133,111 +133,102 @@
       const addProj = (slide, topCm, hCm, prefix) => {
         addDot(slide, topCm);
         slide.addText(val(`${prefix}_title`), {
-          x: cm(0.94), y: cm(topCm), w: cm(13.95), h: cm(0.42),
-          fontFace: 'Microsoft YaHei', fontSize: 9.6, bold: true, color: DARK, margin: 0
+          x: cm(0.79), y: cm(topCm), w: cm(14.15), h: cm(0.45),
+          fontFace: 'Microsoft YaHei', fontSize: 10.6, bold: true, color: DARK, margin: 0
         });
         slide.addText(val(`${prefix}_period`), {
-          x: cm(14.95), y: cm(topCm), w: cm(3.50), h: cm(0.42),
-          fontFace: 'Microsoft YaHei', fontSize: 9.2, color: BLUE, align: 'right', margin: 0
+          x: cm(15.00), y: cm(topCm), w: cm(3.60), h: cm(0.45),
+          fontFace: 'Microsoft YaHei', fontSize: 9.9, color: BLUE, align: 'right', margin: 0
         });
         slide.addText([
-          { text: '• 内容与方法：', options: { bold: true, fontSize: 8.6, fontFace: 'SimSun', color: DARK } },
-          { text: val(`${prefix}_focus`) + '\n', options: { fontSize: 8.6, fontFace: 'SimSun', color: DARK } },
-          { text: '• 工作成果：', options: { bold: true, fontSize: 8.6, fontFace: 'SimSun', color: DARK } },
-          { text: val(`${prefix}_result`), options: { fontSize: 8.6, fontFace: 'SimSun', color: DARK } }
+          { text: '• 内容与方法：', options: { bold: true, fontSize: 9.55, fontFace: 'SimSun', color: DARK } },
+          { text: val(`${prefix}_focus`) + '\n', options: { fontSize: 9.55, fontFace: 'SimSun', color: DARK } },
+          { text: '• 工作成果：', options: { bold: true, fontSize: 9.55, fontFace: 'SimSun', color: DARK } },
+          { text: val(`${prefix}_result`), options: { fontSize: 9.55, fontFace: 'SimSun', color: DARK } }
         ], {
-          x: cm(0.94), y: cm(topCm + 0.42), w: cm(17.51), h: cm(hCm - 0.42),
-          valign: 'top', margin: 0, lineSpacingMultiple: 1.12
+          x: cm(0.79), y: cm(topCm + 0.45), w: cm(17.81), h: cm(hCm - 0.45),
+          valign: 'top', margin: 0, lineSpacingMultiple: 1.15
         });
       };
 
       // Single-page Slide 1
       const s1 = pptx.addSlide();
-      s1.addImage({ data: bannerData, x: cm(0.60), y: cm(0.28), w: cm(5.05), h: cm(1.34) });
-      s1.addImage({ data: portraitData, x: cm(16.25), y: cm(0.32), w: cm(2.20), h: cm(2.92) });
+      s1.addImage({ data: bannerData, x: cm(0.45), y: cm(0.20), w: cm(4.90), h: cm(1.30) });
+      s1.addImage({ data: portraitData, x: cm(16.50), y: cm(0.20), w: cm(2.10), h: cm(3.00) });
       s1.addText(val('name'), {
-        x: cm(9.00), y: cm(0.30), w: cm(4.00), h: cm(0.95),
-        fontFace: 'STXinwei', fontSize: 22.5, bold: true, color: DARK, margin: 0
+        x: cm(8.80), y: cm(0.22), w: cm(4.00), h: cm(0.95),
+        fontFace: 'STXinwei', fontSize: 24.5, bold: true, color: DARK, margin: 0
       });
       s1.addText([
-        { text: val('meta1') + '\n', options: { fontSize: 9.2, fontFace: 'SimSun', color: DARK } },
-        { text: val('meta2') + '\n', options: { fontSize: 9.2, fontFace: 'SimSun', color: DARK } },
-        { text: val('meta3'), options: { fontSize: 9.0, fontFace: 'Times New Roman', color: MUTED } }
-      ], { x: cm(0.60), y: cm(1.68), w: cm(15.40), h: cm(1.50), margin: 0, lineSpacingMultiple: 1.24 });
+        { text: val('meta1') + '\n', options: { fontSize: 9.9, fontFace: 'SimSun', color: DARK } },
+        { text: val('meta2') + '\n', options: { fontSize: 9.9, fontFace: 'SimSun', color: DARK } },
+        { text: val('meta3'), options: { fontSize: 9.7, fontFace: 'Times New Roman', color: MUTED } }
+      ], { x: cm(0.45), y: cm(1.56), w: cm(15.85), h: cm(1.56), margin: 0, lineSpacingMultiple: 1.24 });
 
-      addSection(s1, val('s1_edu_title'), 3.28);
+      addSection(s1, val('s1_edu_title'), 3.20);
       const addEdu = (topCm, prefix) => {
         const cols = [
-          [0.60, 3.25, `${prefix}_period`, 'left'],
-          [3.90, 3.70, `${prefix}_school`, 'left'],
-          [7.65, 4.75, `${prefix}_major`, 'left'],
-          [12.45, 2.80, `${prefix}_degree`, 'left'],
-          [15.35, 3.10, `${prefix}_gpa`, 'right']
+          [0.45, 3.65, `${prefix}_period`, 'left'],
+          [4.15, 3.70, `${prefix}_school`, 'left'],
+          [7.90, 4.75, `${prefix}_major`, 'left'],
+          [12.70, 2.70, `${prefix}_degree`, 'left'],
+          [15.45, 3.15, `${prefix}_gpa`, 'right']
         ];
         for (const [x, w, k, align] of cols) {
           s1.addText(val(k), {
-            x: cm(x), y: cm(topCm), w: cm(w), h: cm(0.40),
-            fontFace: 'SimSun', fontSize: 9.2, bold: true, color: DARK, align, margin: 0
+            x: cm(x), y: cm(topCm), w: cm(w), h: cm(0.43),
+            fontFace: 'SimSun', fontSize: 9.9, bold: true, color: DARK, align, margin: 0
           });
         }
         s1.addText(val(`${prefix}_courses`), {
-          x: cm(0.78), y: cm(topCm + 0.40), w: cm(17.67), h: cm(0.42),
-          fontFace: 'SimSun', fontSize: 8.2, color: MUTED, valign: 'top', margin: 0
+          x: cm(0.65), y: cm(topCm + 0.43), w: cm(17.95), h: cm(0.44),
+          fontFace: 'SimSun', fontSize: 9.05, color: MUTED, valign: 'top', margin: 0
         });
       };
-      addEdu(3.82, 'edu1');
-      addEdu(4.74, 'edu2');
+      addEdu(3.76, 'edu1');
+      addEdu(4.70, 'edu2');
 
-      addSection(s1, val('s1_proj_title'), 5.68);
-      addDashLine(s1, 6.36, 8.75);
-      addProj(s1, 6.22, 2.65, 'p1');
-      addProj(s1, 8.98, 2.02, 'p2');
-      addProj(s1, 11.12, 2.45, 'p3');
-      addProj(s1, 13.70, 1.56, 'p4');
+      addSection(s1, val('s1_skill_title'), 5.64);
+      const skillRuns = [1, 2, 3].flatMap((i, idx) => ([
+        { text: `• ${val(`sk${i}_head`)}`, options: { bold: true, fontFace: 'SimSun', fontSize: 9.55, color: DARK } },
+        { text: val(`sk${i}_desc`) + (idx < 2 ? '\n' : ''), options: { fontFace: 'SimSun', fontSize: 9.55, color: DARK } }
+      ]));
+      s1.addText(skillRuns, {
+        x: cm(0.45), y: cm(6.20), w: cm(18.15), h: cm(2.75),
+        valign: 'top', margin: 0, lineSpacingMultiple: 1.15
+      });
 
-      addSection(s1, val('s1_pub_title'), 15.46);
-      const pubRuns = ['pub1', 'pub2', 'pub3', 'pub4', 'pub5', 'pub6', 'pub7'].map(k => ({
-        text: val(k) + '\n',
-        options: { fontFace: 'Times New Roman', fontSize: 7.35, color: DARK }
+      addSection(s1, val('s1_proj_title'), 8.95);
+      addDashLine(s1, 9.65, 7.75);
+      addProj(s1, 9.51, 2.30, 'p1');
+      addProj(s1, 11.90, 1.80, 'p2');
+      addProj(s1, 13.78, 1.92, 'p3');
+      addProj(s1, 15.78, 1.85, 'p4');
+
+      addSection(s1, val('s1_pub_title'), 17.78);
+      const pubRuns = ['pub1', 'pub2', 'pub3', 'pub4', 'pub5', 'pub6', 'pub7'].map((k, idx) => ({
+        text: val(k) + (idx < 6 ? '\n' : ''),
+        options: { fontFace: 'Times New Roman', fontSize: 8.4, color: DARK }
       }));
       s1.addText(pubRuns, {
-        x: cm(0.60), y: cm(16.00), w: cm(17.85), h: cm(2.95),
-        valign: 'top', margin: 0, lineSpacingMultiple: 1.16
+        x: cm(0.45), y: cm(18.34), w: cm(18.15), h: cm(4.35),
+        valign: 'top', margin: 0, lineSpacingMultiple: 1.18
       });
 
-      addSection(s1, val('s1_awd_title'), 19.00);
-      const awdRuns = ['awd1', 'awd2', 'awd3', 'awd4', 'awd5'].map(k => ({
-        text: `• ${val(k)}\n`,
-        options: { fontFace: 'SimSun', fontSize: 8.45, color: DARK }
+      addSection(s1, val('s1_awd_title'), 22.72);
+      const awdRuns = ['awd1', 'awd2', 'awd3', 'awd4', 'awd5'].map((k, idx) => ({
+        text: `• ${val(k)}` + (idx < 4 ? '\n' : ''),
+        options: { fontFace: 'SimSun', fontSize: 9.6, color: DARK }
       }));
       s1.addText(awdRuns, {
-        x: cm(0.60), y: cm(19.54), w: cm(17.85), h: cm(3.05),
-        valign: 'top', margin: 0, lineSpacingMultiple: 1.20
+        x: cm(0.45), y: cm(23.28), w: cm(18.15), h: cm(2.60),
+        valign: 'top', margin: 0, lineSpacingMultiple: 1.24
       });
 
-      addSection(s1, val('s1_prac_title'), 22.85);
-      addDashLine(s1, 23.52, 1.56);
-      const pracTops = [23.40, 24.24, 24.82];
-      ['pr1', 'pr2', 'pr3'].forEach((pr, idx) => {
-        const top = pracTops[idx];
-        addDot(s1, top, 0.11);
-        s1.addText([
-          { text: `${val(`${pr}_title`)}：`, options: { fontFace: 'Microsoft YaHei', fontSize: 8.5, bold: true, color: DARK } },
-          { text: val(`${pr}_desc`), options: { fontFace: 'SimSun', fontSize: 8.45, color: DARK } }
-        ], {
-          x: cm(0.94), y: cm(top), w: cm(14.00), h: cm(0.72),
-          valign: 'top', margin: 0, lineSpacingMultiple: 1.14
-        });
-        s1.addText(val(`${pr}_period`), {
-          x: cm(14.95), y: cm(top), w: cm(3.50), h: cm(0.36),
-          fontFace: 'Microsoft YaHei', fontSize: 8.5, color: BLUE, align: 'right', margin: 0
-        });
-      });
-
-      addSection(s1, val('s1_hobby_title'), 25.65);
+      addSection(s1, val('s1_hobby_title'), 26.05);
       s1.addText(`• ${val('hob1')}`, {
-        x: cm(0.60), y: cm(26.20), w: cm(17.85), h: cm(1.00),
-        fontFace: 'SimSun', fontSize: 8.6, color: DARK, valign: 'top', margin: 0, lineSpacingMultiple: 1.20
+        x: cm(0.45), y: cm(26.60), w: cm(18.15), h: cm(0.65),
+        fontFace: 'SimSun', fontSize: 9.6, color: DARK, valign: 'top', margin: 0, lineSpacingMultiple: 1.18
       });
 
       await pptx.writeFile({ fileName: '刘宇杰_求职简历_自定义.pptx' });

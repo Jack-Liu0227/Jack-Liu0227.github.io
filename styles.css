@@ -880,30 +880,48 @@ main { min-width: 0; }
 }
 
 .resume-slide-onepage {
-  padding: 4mm 6mm;
+  padding: 2.5mm 4.5mm;
 }
 .resume-slide-onepage .rs-banner { width: 49mm; }
-.resume-slide-onepage .rs-name { font-size: 21pt; margin-top: 1mm; }
-.resume-slide-onepage .rs-portrait { width: 21.5mm; height: 28.5mm; }
-.resume-slide-onepage .rs-meta { margin-top: -13mm; padding-right: 24mm; font-size: 8.8pt; line-height: 1.4; }
-.resume-slide-onepage .rs-meta-muted { font-size: 8.5pt; }
-.resume-slide-onepage .rs-section { margin-top: 2.2mm; }
-.resume-slide-onepage .rs-sec-title { margin: 0 0 1.3mm; padding-bottom: 0.6mm; font-size: 10.6pt; }
-.resume-slide-onepage .rs-edu-item { margin-bottom: 1.2mm; }
-.resume-slide-onepage .rs-edu-row { font-size: 8.8pt; grid-template-columns: 32mm 36mm 46mm 24mm 1fr; }
-.resume-slide-onepage .rs-edu-courses { margin: 0.4mm 0 0 1.5mm; font-size: 7.9pt; line-height: 1.25; }
-.resume-slide-onepage .rs-tl-item { margin-bottom: 1.8mm; }
-.resume-slide-onepage .rs-tl-item.compact-inline { margin-bottom: 1.2mm; }
-.resume-slide-onepage .rs-tl-head h3 { font-size: 9.2pt; }
-.resume-slide-onepage .rs-tl-period { font-size: 8.6pt; }
-.resume-slide-onepage .rs-bullets { margin: 0.4mm 0 0; padding-left: 3.5mm; font-size: 8.1pt; line-height: 1.28; }
-.resume-slide-onepage .rs-bullets > li { margin-bottom: 0.3mm; }
-.resume-slide-onepage .rs-pub-list { font-size: 7.5pt; line-height: 1.28; }
+.resume-slide-onepage .rs-name { font-size: 24pt; margin-top: 0.5mm; }
+.resume-slide-onepage .rs-portrait { width: 21mm; height: 30mm; }
+.resume-slide-onepage .rs-meta { margin-top: -13.5mm; padding-right: 23mm; font-size: 9.6pt; line-height: 1.38; }
+.resume-slide-onepage .rs-meta-muted { font-size: 9.4pt; }
+.resume-slide-onepage .rs-section { margin-top: 2mm; }
+.resume-slide-onepage .rs-sec-title { margin: 0 0 1.2mm; padding-bottom: 0.5mm; font-size: 11.8pt; }
+.resume-slide-onepage .rs-edu-item { margin-bottom: 1.1mm; }
+.resume-slide-onepage .rs-edu-row { font-size: 9.6pt; grid-template-columns: 35mm 37mm 47mm 26mm 1fr; }
+.resume-slide-onepage .rs-edu-courses { margin: 0.4mm 0 0 1.5mm; font-size: 8.8pt; line-height: 1.25; }
+.resume-slide-onepage .rs-tl-item { margin-bottom: 1.7mm; }
+.resume-slide-onepage .rs-tl-head h3 { font-size: 10.2pt; }
+.resume-slide-onepage .rs-tl-period { font-size: 9.5pt; }
+.resume-slide-onepage .rs-bullets { margin: 0.4mm 0 0; padding-left: 3.5mm; font-size: 9.2pt; line-height: 1.3; }
+.resume-slide-onepage .rs-bullets > li { margin-bottom: 0.35mm; }
+.resume-slide-onepage .rs-pub-list { font-size: 8.3pt; line-height: 1.3; }
 .resume-slide-onepage .rs-pub-list li { margin-bottom: 0.7mm; }
-.resume-slide-onepage .rs-plain-bullets { font-size: 8.1pt; line-height: 1.32; padding-left: 3.8mm; }
-.resume-slide-onepage .rs-plain-bullets li { margin-bottom: 0.5mm; }
-.rs-prac-inline { margin: 0; font-size: 8.1pt; line-height: 1.28; }
-.rs-prac-inline strong { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; color: #0f172a; }
+.resume-slide-onepage .rs-plain-bullets { font-size: 9.2pt; line-height: 1.34; padding-left: 4mm; }
+.resume-slide-onepage .rs-plain-bullets li { margin-bottom: 0.6mm; }
+
+.skills-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.skill-category-item {
+  border: 1px solid var(--card-border);
+  border-left: 4px solid var(--primary);
+  background: #ffffff;
+  border-radius: 4px;
+  padding: 10px 16px;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #334155;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+}
+.skill-category-label {
+  font-weight: 700;
+  color: var(--primary);
+}
 
 .resume-workspace.is-editing [data-key] {
   outline: 1px dashed rgba(0, 112, 192, 0.45);

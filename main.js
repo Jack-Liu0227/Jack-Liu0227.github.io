@@ -4,7 +4,7 @@
   const content = window.homepageContent;
   const settings = window.homepageSettings;
   const languageKey = 'academic-homepage-language';
-  const sectionOrder = ['about', 'education', 'projects', 'publications', 'awards', 'practice'];
+  const sectionOrder = ['about', 'education', 'skills', 'projects', 'publications', 'awards'];
   const main = document.getElementById('main-content');
   const languageButton = document.getElementById('language-switch');
   const status = document.getElementById('statistics-status');
@@ -180,16 +180,17 @@
       const paragraphs = element('div', undefined, 'paragraphs');
       paragraphs.append(...data.paragraphs.map(linkedParagraph));
       section.append(paragraphs);
-      if (data.skills && data.skills.length) {
-        const skillsRow = element('div', undefined, 'skills-row');
-        if (data.skillsTitle) {
-          skillsRow.append(element('span', data.skillsTitle, 'skills-label'));
+    } else if (id === 'skills') {
+      const list = element('div', undefined, 'skills-card-list');
+      list.append(...data.items.map(entry => {
+        const card = element('div', undefined, 'skill-category-item');
+        if (entry.label) {
+          card.append(element('span', entry.label, 'skill-category-label'));
         }
-        const tagsWrap = element('div', undefined, 'skills-tags');
-        tagsWrap.append(...data.skills.map(s => element('span', s, 'skill-pill')));
-        skillsRow.append(tagsWrap);
-        section.append(skillsRow);
-      }
+        card.append(parseFormattedText(entry.description));
+        return card;
+      }));
+      section.append(list);
     } else if (id === 'education') {
       const list = element('div', undefined, 'education-list');
       list.append(...data.items.map(entry => {
@@ -318,23 +319,6 @@
         footerBox.append(btn);
         section.append(footerBox);
       }
-    } else if (id === 'practice') {
-      const list = element('ul', undefined, 'history-list');
-      list.append(...data.items.map(entry => {
-        const item = element('li');
-        const details = element('div', undefined, 'history-details');
-        const inst = linkedParagraph(entry.institution);
-        inst.className = 'history-institution';
-        details.append(inst);
-        if (entry.detail) {
-          const det = linkedParagraph(entry.detail);
-          det.className = 'history-detail-text';
-          details.append(det);
-        }
-        item.append(element('span', entry.period, 'history-period'), details);
-        return item;
-      }));
-      section.append(list);
     }
     return section;
   }
