@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const STORAGE_KEY = 'resume_ppt_edits_v5';
+  const STORAGE_KEY = 'resume_ppt_edits_v6';
   const editToggle = document.getElementById('resume-edit-toggle');
   const resetBtn = document.getElementById('resume-reset-btn');
   const exportPptxBtn = document.getElementById('resume-export-pptx');

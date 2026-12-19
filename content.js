@@ -80,7 +80,7 @@ window.homepageContent = {
               'Turab Lookman*, **Yujie Liu**, Zhibin Gao*. **Materials informatics: Emergence to autonomous discovery in the age of ai**. ***Advanced Materials***, 2026, 38(29): e2515941. [DOI: 10.1002/adma.202515941](https://doi.org/10.1002/adma.202515941) <span class="paper-tag">二作</span> <span class="paper-tag hot">高被引</span>',
               '**Yujie Liu**, et al. **Quantifying Out-of-Distribution Data Severity with Wasserstein Distances: Benchmarking Large Language Models for Alloy Property Prediction** (*Under peer review*, 2026) <span class="paper-tag review">审稿中</span>',
               '**Yujie Liu**, et al. **Machine Learning for Materials Fails Differently on Unfamiliar Composition and Processing than on Unprecedented Properties** (*Under peer review*, 2026) <span class="paper-tag review">审稿中</span>',
-              '开源金属材料数据库 **matdb**：[Jack-Liu0227/AlloyDatabase](https://github.com/Jack-Liu0227/AlloyDatabase)（铝合金 / HEA / 钢 / 钛合金数据检索、性能预测与多目标逆向设计） <span class="paper-tag">开源平台</span>'
+              '开源金属材料数据库 **matdb**：[https://database.ai4materials.dpdns.org/](https://database.ai4materials.dpdns.org/)（铝合金 / HEA / 钢 / 钛合金数据检索、性能预测与多目标逆向设计） <span class="paper-tag">在线平台</span>'
             ]
           },
           {
@@ -245,7 +245,7 @@ window.homepageContent = {
               'Turab Lookman*, **Yujie Liu**, Zhibin Gao*. **Materials informatics: Emergence to autonomous discovery in the age of ai**. ***Advanced Materials***, 2026, 38(29): e2515941. [DOI: 10.1002/adma.202515941](https://doi.org/10.1002/adma.202515941) <span class="paper-tag">Second Author</span> <span class="paper-tag hot">Highly Cited</span>',
               '**Yujie Liu**, et al. **Quantifying Out-of-Distribution Data Severity with Wasserstein Distances: Benchmarking Large Language Models for Alloy Property Prediction** (*Under peer review*, 2026) <span class="paper-tag review">Under Review</span>',
               '**Yujie Liu**, et al. **Machine Learning for Materials Fails Differently on Unfamiliar Composition and Processing than on Unprecedented Properties** (*Under peer review*, 2026) <span class="paper-tag review">Under Review</span>',
-              'Open-source alloy materials database **matdb**: [Jack-Liu0227/AlloyDatabase](https://github.com/Jack-Liu0227/AlloyDatabase) (Al / HEA / steel / Ti alloy data query, property prediction, and multi-objective inverse design) <span class="paper-tag">Open Source</span>'
+              'Open-source alloy materials database **matdb**: [https://database.ai4materials.dpdns.org/](https://database.ai4materials.dpdns.org/) (Al / HEA / steel / Ti alloy data query, property prediction, and multi-objective inverse design) <span class="paper-tag">Online Platform</span>'
             ]
           },
           {
